@@ -2,10 +2,12 @@
  * 맵 뷰어 — 지도 + 레이어 토글 + 박격포 계산기 + (로그인 시) 관리자 편집.
  * 관리자 인증은 전용 라우트 없이 구석 자물쇠 아이콘 → AdminLoginModal로만 진입한다.
  */
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { Link, useParams } from "react-router";
 import { ArrowLeft, Lock, ShieldCheck } from "lucide-react";
-import { useMap } from "../api/maps";
+import { useQueryClient } from "@tanstack/react-query";
+import { useMap, useMaps } from "../api/maps";
+import { prefetchZoneHeatmaps, useZoneHeatmap } from "../api/zoneHeatmap";
 import { usePublicSpawnPoints } from "../api/spawnPoints";
 import { useMapUiStore } from "../stores/mapUiStore";
 import { useAdminAuthStore } from "../stores/adminAuth.store";
@@ -35,6 +37,40 @@ export function MapViewerPage() {
   const setPendingAdminPoint = useMapUiStore(
     (state) => state.setPendingAdminPoint,
   );
+
+  const showZoneHeatmap = useMapUiStore((state) => state.showZoneHeatmap);
+  const zonePhase = useMapUiStore((state) => state.zonePhase);
+  const setZonePhase = useMapUiStore((state) => state.setZonePhase);
+  const queryClient = useQueryClient();
+  const { data: maps } = useMaps();
+  const { data: heatmap } = useZoneHeatmap(map?.slug);
+  const maxPhase = heatmap?.phases.length ?? 0;
+
+  // 현재 맵 로드 후 나머지 맵을 선로딩해 맵 탭 전환 시 대기 없게 한다.
+  useEffect(() => {
+    if (heatmap === undefined || !maps) return;
+    prefetchZoneHeatmaps(
+      queryClient,
+      maps.map((m) => m.slug).filter((s) => s !== slug),
+    );
+  }, [heatmap, maps, slug, queryClient]);
+
+  // 맵마다 페이즈 수가 달라 전환 시 현재 페이즈를 새 범위로 clamp
+  useEffect(() => {
+    if (maxPhase > 0)
+      setZonePhase(useMapUiStore.getState().zonePhase, maxPhase);
+  }, [maxPhase, setZonePhase]);
+
+  useEffect(() => {
+    if (!showZoneHeatmap || maxPhase === 0) return;
+    function onKeyDown(e: KeyboardEvent) {
+      const target = e.target as HTMLElement;
+      if (/^(INPUT|TEXTAREA|SELECT)$/.test(target.tagName)) return;
+      if (/^[1-9]$/.test(e.key)) setZonePhase(Number(e.key), maxPhase);
+    }
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [showZoneHeatmap, maxPhase, setZonePhase]);
 
   const token = useAdminAuthStore((state) => state.token);
   const logout = useAdminAuthStore((state) => state.logout);
@@ -116,12 +152,18 @@ export function MapViewerPage() {
             map={map}
             spawnPoints={spawnPoints}
             onPixelClick={handleMapClick}
+            zoneHeatmap={
+              showZoneHeatmap && heatmap
+                ? { heatmap, phase: zonePhase }
+                : undefined
+            }
           />
         </div>
         <aside className="w-full shrink-0 overflow-y-auto lg:w-[280px]">
           <LayerTogglePanel
             spawnPoints={spawnPoints}
             isLoading={isSpawnPointsLoading}
+            heatmap={heatmap}
           />
           <MortarCalculatorPanel map={map} />
           {token && mode === "admin-edit" && (

@@ -25,6 +25,9 @@ interface MapUiState {
   /** 인게임 8x8 콜아웃 그리드(A1~H8) 오버레이 표시 여부 — 스폰 포인트 레이어와 달리
    *  API 조회 필터가 아니라 순수 프론트 렌더링 토글이라 layers와 분리해뒀다. */
   showGrid: boolean;
+  /** 경쟁전 자기장 히트맵 표시 여부와 현재 페이즈(1부터). */
+  showZoneHeatmap: boolean;
+  zonePhase: number;
   mode: MapInteractionMode;
   mortarPointA: PixelPoint | null;
   mortarPointB: PixelPoint | null;
@@ -32,6 +35,9 @@ interface MapUiState {
   pendingAdminPoint: PixelPoint | null;
   toggleLayer: (key: keyof LayerToggles) => void;
   toggleGrid: () => void;
+  toggleZoneHeatmap: () => void;
+  /** 가용 페이즈 수가 맵마다 달라 호출자가 maxPhase를 넘겨 1..maxPhase로 clamp. */
+  setZonePhase: (phase: number, maxPhase: number) => void;
   setMode: (mode: MapInteractionMode) => void;
   /** 계산 모드 클릭 처리 — A가 비어있으면 A로, 아니면 B로, 둘 다 차있으면 새로 A부터 시작. */
   registerMortarClick: (point: PixelPoint) => void;
@@ -50,6 +56,8 @@ export const useMapUiStore = create<MapUiState>((set) => ({
     gasStation: true,
   },
   showGrid: false,
+  showZoneHeatmap: false,
+  zonePhase: 1,
   mode: "view",
   mortarPointA: null,
   mortarPointB: null,
@@ -59,6 +67,10 @@ export const useMapUiStore = create<MapUiState>((set) => ({
       layers: { ...state.layers, [key]: !state.layers[key] },
     })),
   toggleGrid: () => set((state) => ({ showGrid: !state.showGrid })),
+  toggleZoneHeatmap: () =>
+    set((state) => ({ showZoneHeatmap: !state.showZoneHeatmap })),
+  setZonePhase: (phase, maxPhase) =>
+    set({ zonePhase: Math.min(Math.max(phase, 1), Math.max(maxPhase, 1)) }),
   setMode: (mode) =>
     set({
       mode,

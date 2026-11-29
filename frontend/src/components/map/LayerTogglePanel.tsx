@@ -11,11 +11,13 @@ import {
   Fuel,
   Crosshair,
   Grid3x3,
+  Flame,
 } from "lucide-react";
 import { useMapUiStore, type LayerToggles } from "../../stores/mapUiStore";
 import type { SpawnPoint } from "../../lib/schemas";
 import { LAYER_LABELS, LAYER_TYPE_GROUPS } from "../../lib/spawnPointMeta";
 import { LayerEmptyState } from "./LayerEmptyState";
+import type { LoadedHeatmap } from "../../lib/zoneHeatmap";
 import { Panel } from "../ui/Panel";
 
 // 지도 마커 아이콘(SpawnPointMarker)과 동일한 세트로 통일 — 비밀의 방/지하벙커는
@@ -37,14 +39,21 @@ const LAYER_KEYS = Object.keys(LAYER_TYPE_GROUPS) as (keyof LayerToggles)[];
 export function LayerTogglePanel({
   spawnPoints,
   isLoading,
+  heatmap,
 }: {
   spawnPoints: SpawnPoint[];
   isLoading: boolean;
+  /** undefined = 로딩 중, null = 해당 맵 집계 없음. */
+  heatmap: LoadedHeatmap | null | undefined;
 }) {
   const layers = useMapUiStore((state) => state.layers);
   const toggleLayer = useMapUiStore((state) => state.toggleLayer);
   const showGrid = useMapUiStore((state) => state.showGrid);
   const toggleGrid = useMapUiStore((state) => state.toggleGrid);
+  const showZoneHeatmap = useMapUiStore((state) => state.showZoneHeatmap);
+  const toggleZoneHeatmap = useMapUiStore((state) => state.toggleZoneHeatmap);
+  const zonePhase = useMapUiStore((state) => state.zonePhase);
+  const setZonePhase = useMapUiStore((state) => state.setZonePhase);
   const mode = useMapUiStore((state) => state.mode);
   const setMode = useMapUiStore((state) => state.setMode);
 
@@ -93,6 +102,46 @@ export function LayerTogglePanel({
           <Grid3x3 size={16} className="text-sub" />
           그리드(A1~H8)
         </label>
+        <label
+          className={`mt-3 flex items-center gap-2 text-sm text-ink ${heatmap ? "cursor-pointer" : "opacity-50"}`}
+        >
+          <input
+            type="checkbox"
+            checked={showZoneHeatmap && Boolean(heatmap)}
+            disabled={!heatmap}
+            onChange={toggleZoneHeatmap}
+            className="accent-accent h-4 w-4"
+          />
+          <Flame size={16} className="text-sub" />
+          자기장 히트맵(경쟁전)
+        </label>
+        {heatmap === null && (
+          <p className="mt-1 pl-6 text-xs text-sub">집계 준비중</p>
+        )}
+        {heatmap && showZoneHeatmap && (
+          <div className="mt-2 pl-6">
+            <div className="flex items-center gap-2">
+              <input
+                type="range"
+                aria-label="자기장 페이즈"
+                min={1}
+                max={heatmap.phases.length}
+                value={zonePhase}
+                onChange={(e) =>
+                  setZonePhase(Number(e.target.value), heatmap.phases.length)
+                }
+                className="accent-accent w-full"
+              />
+              <span className="w-12 shrink-0 text-xs text-ink">
+                {zonePhase}페이즈
+              </span>
+            </div>
+            <p className="mt-1 text-xs text-sub">
+              경쟁전 {Math.max(...heatmap.phases.map((p) => p.sampleCount))}판 ·
+              집계일 {heatmap.aggregatedAt.slice(0, 10)}
+            </p>
+          </div>
+        )}
       </div>
 
       <div className="mt-5 border-t border-border pt-4">
