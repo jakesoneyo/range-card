@@ -11,13 +11,17 @@ import {
   type LoadedHeatmap,
 } from "../lib/zoneHeatmap";
 
-/** 정적 파일이 없으면(아직 집계 전인 맵) null, 그 외 실패는 throw. */
+/**
+ * 정적 파일이 없으면(아직 집계 전인 맵) null, 그 외 실패는 throw.
+ * SPA rewrite 때문에 없는 파일도 200 text/html로 오므로 JSON이 아닌 응답도 "없음"으로 본다.
+ */
 export async function loadZoneHeatmap(
   slug: string,
 ): Promise<LoadedHeatmap | null> {
   const res = await fetch(`/heatmaps/${slug}.json`);
   if (res.status === 404) return null;
   if (!res.ok) throw new Error(`히트맵 로드 실패: ${res.status}`);
+  if (!res.headers.get("content-type")?.includes("json")) return null;
   const file = ZoneHeatmapFileSchema.parse(await res.json());
   const phases = await Promise.all(
     file.phases.map(async (p) => {

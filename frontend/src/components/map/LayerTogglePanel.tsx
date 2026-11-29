@@ -52,7 +52,11 @@ export function LayerTogglePanel({
   const toggleGrid = useMapUiStore((state) => state.toggleGrid);
   const showZoneHeatmap = useMapUiStore((state) => state.showZoneHeatmap);
   const toggleZoneHeatmap = useMapUiStore((state) => state.toggleZoneHeatmap);
-  const zonePhase = useMapUiStore((state) => state.zonePhase);
+  const storedPhase = useMapUiStore((state) => state.zonePhase);
+  const zonePhase = Math.max(
+    1,
+    Math.min(storedPhase, heatmap?.phases.length ?? 1),
+  );
   const setZonePhase = useMapUiStore((state) => state.setZonePhase);
   const mode = useMapUiStore((state) => state.mode);
   const setMode = useMapUiStore((state) => state.setMode);
@@ -138,7 +142,7 @@ export function LayerTogglePanel({
             </div>
             <p className="mt-1 text-xs text-sub">
               경쟁전 {Math.max(...heatmap.phases.map((p) => p.sampleCount))}판 ·
-              집계일 {heatmap.aggregatedAt.slice(0, 10)}
+              집계일 {heatmap.aggregatedAt.slice(0, 10)} · 색은 페이즈 내 상대값
             </p>
           </div>
         )}

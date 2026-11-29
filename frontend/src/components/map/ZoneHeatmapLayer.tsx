@@ -2,7 +2,7 @@
  * 페이즈별 자기장 히트맵 오버레이. 모든 페이즈 ImageOverlay를 미리 마운트해 두고 opacity만 바꿔
  * 전환 시 재계산·네트워크·재생성이 없다. hover는 메모리 그리드를 O(1)로 조회한다.
  */
-import { useCallback, useEffect, useRef } from "react";
+import { useCallback, useEffect, useMemo, useRef } from "react";
 import { ImageOverlay, useMapEvent } from "react-leaflet";
 import { latLngToPixel } from "../../lib/geo";
 import { GRID_SIZE, type LoadedHeatmap } from "../../lib/zoneHeatmap";
@@ -29,10 +29,14 @@ export function ZoneHeatmapLayer({
   imageSizePx: number;
   onHover: (v: ZoneHover | null) => void;
 }) {
-  const bounds: [[number, number], [number, number]] = [
-    [0, 0],
-    [imageSizePx, imageSizePx],
-  ];
+  // 참조가 바뀌면 ImageOverlay가 setBounds를 다시 호출하므로 hover 리렌더마다 새로 만들지 않는다
+  const bounds = useMemo<[[number, number], [number, number]]>(
+    () => [
+      [0, 0],
+      [imageSizePx, imageSizePx],
+    ],
+    [imageSizePx],
+  );
   // 마지막 커서 셀 — 마우스가 멈춘 채 페이즈만 바뀌어도 배지를 갱신하려고 보관
   const cell = useRef<number | null>(null);
 

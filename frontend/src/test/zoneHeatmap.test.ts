@@ -39,4 +39,26 @@ describe("zoneHeatmap", () => {
     );
     expect(await loadZoneHeatmap("miramar")).toBeNull();
   });
+
+  it("200이어도 JSON이 아니면(SPA rewrite html) null", async () => {
+    vi.stubGlobal(
+      "fetch",
+      vi.fn().mockResolvedValue(
+        new Response("<html/>", {
+          status: 200,
+          headers: { "Content-Type": "text/html" },
+        }),
+      ),
+    );
+    expect(await loadZoneHeatmap("miramar")).toBeNull();
+  });
+
+  it("gridToRgba는 페이즈 최대값 기준 상대 색상", () => {
+    const rel = gridToRgba(Uint8Array.of(0, 5, 10));
+    const abs = gridToRgba(Uint8Array.of(0, 100));
+    expect(Array.from(rel.slice(8, 12))).toEqual(Array.from(abs.slice(4, 8)));
+    expect(rel[3]).toBe(0);
+    const mid = gridToRgba(Uint8Array.of(50, 100));
+    expect(Array.from(rel.slice(4, 8))).toEqual(Array.from(mid.slice(0, 4)));
+  });
 });

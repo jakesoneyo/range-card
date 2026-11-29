@@ -39,12 +39,14 @@ export function MapViewerPage() {
   );
 
   const showZoneHeatmap = useMapUiStore((state) => state.showZoneHeatmap);
-  const zonePhase = useMapUiStore((state) => state.zonePhase);
+  const storedPhase = useMapUiStore((state) => state.zonePhase);
   const setZonePhase = useMapUiStore((state) => state.setZonePhase);
   const queryClient = useQueryClient();
   const { data: maps } = useMaps();
   const { data: heatmap } = useZoneHeatmap(map?.slug);
   const maxPhase = heatmap?.phases.length ?? 0;
+  // 맵 전환 직후 한 프레임이라도 phase > max면 전 오버레이가 투명해지므로 렌더 시점에 clamp
+  const zonePhase = Math.max(1, Math.min(storedPhase, maxPhase));
 
   // 현재 맵 로드 후 나머지 맵을 선로딩해 맵 탭 전환 시 대기 없게 한다.
   useEffect(() => {
@@ -64,8 +66,15 @@ export function MapViewerPage() {
   useEffect(() => {
     if (!showZoneHeatmap || maxPhase === 0) return;
     function onKeyDown(e: KeyboardEvent) {
-      const target = e.target as HTMLElement;
-      if (/^(INPUT|TEXTAREA|SELECT)$/.test(target.tagName)) return;
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
+      const t = e.target as HTMLElement;
+      // 체크박스·슬라이더는 클릭 뒤에도 포커스가 남으므로 글자 입력용 요소만 제외
+      const typing =
+        t.isContentEditable ||
+        /^(TEXTAREA|SELECT)$/.test(t.tagName) ||
+        (t instanceof HTMLInputElement &&
+          !/^(checkbox|radio|range|button)$/.test(t.type));
+      if (typing) return;
       if (/^[1-9]$/.test(e.key)) setZonePhase(Number(e.key), maxPhase);
     }
     window.addEventListener("keydown", onKeyDown);
