@@ -32,11 +32,3 @@ export function latLngToPixel(
 ): PixelPoint {
   return { x: latlng.lng, y: imageSizePx - latlng.lat };
 }
-
-/** 배틀그라운드 맵 한 변 길이(cm) — 텔레메트리 좌표 상한. 백엔드 정의와 별도 유지(프론트는 백엔드 코드를 import 못 함). */
-export const MAP_SIZE_CM = 816000;
-
-/** 텔레메트리 cm 좌표 → 이미지 픽셀(좌상단 원점, 축 반전 없음). */
-export function cmToPixel(cm: number, imageSizePx: number): number {
-  return (cm / MAP_SIZE_CM) * imageSizePx;
-}

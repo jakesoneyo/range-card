@@ -26,6 +26,10 @@ export async function loadZoneHeatmap(
   const phases = await Promise.all(
     file.phases.map(async (p) => {
       const grid = await decodeGrid(p.grid);
+      // 백엔드 GRID_SIZE와 어긋나면 ImageData가 모호한 에러를 내므로 여기서 명확히 실패시킨다
+      if (grid.length !== GRID_SIZE ** 2) {
+        throw new Error(`히트맵 그리드 크기 불일치: ${grid.length}`);
+      }
       const canvas = new OffscreenCanvas(GRID_SIZE, GRID_SIZE);
       canvas
         .getContext("2d")!
@@ -50,6 +54,8 @@ const zoneHeatmapQuery = (slug: string) => ({
   queryKey: ["zone-heatmap", slug],
   queryFn: () => loadZoneHeatmap(slug),
   staleTime: 86_400_000,
+  // 선로딩한 맵이 5분 뒤 GC되면 전환이 즉시가 아니게 되고 blob URL도 새로 쌓인다
+  gcTime: Infinity,
 });
 
 export function useZoneHeatmap(slug: string | undefined) {

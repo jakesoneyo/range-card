@@ -4,7 +4,6 @@
  * zoomOffset=2라서 Leaflet 줌 -2..2가 타일 레벨 0..4에 1:1로 대응 — 줌마다 화면 해상도에 맞는
  * 레벨만 요청해 축소 시 요청 폭증과 업스케일 번짐이 없다. 줌 2(=8192px)가 원본 해상도라 maxZoom=2로 캡.
  */
-import { useState } from "react";
 import { MapContainer, TileLayer, useMapEvent } from "react-leaflet";
 import L, { CRS } from "leaflet";
 import { latLngToPixel, type PixelPoint } from "../../lib/geo";
@@ -12,7 +11,7 @@ import type { MapEntity, SpawnPoint } from "../../lib/schemas";
 import { useMapUiStore } from "../../stores/mapUiStore";
 import { SpawnPointMarker } from "./SpawnPointMarker";
 import { GridOverlay } from "./GridOverlay";
-import { ZoneHeatmapLayer, type ZoneHover } from "./ZoneHeatmapLayer";
+import { ZoneHeatmapLayer } from "./ZoneHeatmapLayer";
 import type { LoadedHeatmap } from "../../lib/zoneHeatmap";
 
 function ClickHandler({
@@ -40,7 +39,6 @@ export function MapCanvas({
   zoneHeatmap?: { heatmap: LoadedHeatmap; phase: number };
 }) {
   const showGrid = useMapUiStore((state) => state.showGrid);
-  const [hover, setHover] = useState<ZoneHover | null>(null);
   // 정사각형 맵이라 y축 반전 여부와 무관하게 바운딩박스 자체는 [0, imageSizePx]^2로 동일.
   const bounds: L.LatLngBoundsExpression = [
     [0, 0],
@@ -84,7 +82,6 @@ export function MapCanvas({
             heatmap={zoneHeatmap.heatmap}
             phase={zoneHeatmap.phase}
             imageSizePx={map.imageSizePx}
-            onHover={setHover}
           />
         )}
         {spawnPoints.map((spawnPoint) => (
@@ -96,14 +93,6 @@ export function MapCanvas({
         ))}
         {showGrid && <GridOverlay imageSizePx={map.imageSizePx} />}
       </MapContainer>
-      {zoneHeatmap && hover && (
-        <div
-          role="status"
-          className="pointer-events-none absolute bottom-3 left-3 z-[1000] border border-border bg-panel/90 px-2 py-1 text-xs text-ink"
-        >
-          이 지점 {hover.percent}% · {hover.sampleCount}판
-        </div>
-      )}
     </div>
   );
 }

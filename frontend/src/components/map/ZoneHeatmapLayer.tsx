@@ -1,13 +1,14 @@
 /**
  * 페이즈별 자기장 히트맵 오버레이. 모든 페이즈 ImageOverlay를 미리 마운트해 두고 opacity만 바꿔
- * 전환 시 재계산·네트워크·재생성이 없다. hover는 메모리 그리드를 O(1)로 조회한다.
+ * 전환 시 재계산·네트워크·재생성이 없다. hover는 메모리 그리드를 O(1)로 조회하고,
+ * hover 상태·배지를 이 컴포넌트 안에 가둬 셀이 바뀌어도 MapCanvas(마커 ~150개)가 리렌더되지 않게 한다.
  */
-import { useCallback, useEffect, useMemo, useRef } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { ImageOverlay, useMapEvent } from "react-leaflet";
 import { latLngToPixel } from "../../lib/geo";
 import { GRID_SIZE, type LoadedHeatmap } from "../../lib/zoneHeatmap";
 
-export interface ZoneHover {
+interface ZoneHover {
   percent: number;
   sampleCount: number;
 }
@@ -16,19 +17,17 @@ export interface ZoneHover {
  * @param heatmap 로드된 페이즈별 그리드·PNG
  * @param phase 현재 표시 페이즈(1부터)
  * @param imageSizePx 지도 bounds와 같아야 셀(0,0)이 지도 좌상단에 맞는다
- * @param onHover 커서 지점 값, 지도 밖이면 null
  */
 export function ZoneHeatmapLayer({
   heatmap,
   phase,
   imageSizePx,
-  onHover,
 }: {
   heatmap: LoadedHeatmap;
   phase: number;
   imageSizePx: number;
-  onHover: (v: ZoneHover | null) => void;
 }) {
+  const [hover, setHover] = useState<ZoneHover | null>(null);
   // 참조가 바뀌면 ImageOverlay가 setBounds를 다시 호출하므로 hover 리렌더마다 새로 만들지 않는다
   const bounds = useMemo<[[number, number], [number, number]]>(
     () => [
@@ -42,12 +41,12 @@ export function ZoneHeatmapLayer({
 
   const emit = useCallback(() => {
     const p = heatmap.phases.find((x) => x.phase === phase);
-    onHover(
+    setHover(
       p && cell.current !== null
         ? { percent: p.grid[cell.current], sampleCount: p.sampleCount }
         : null,
     );
-  }, [heatmap, phase, onHover]);
+  }, [heatmap, phase]);
 
   useEffect(emit, [emit]);
 
@@ -66,12 +65,21 @@ export function ZoneHeatmapLayer({
     emit();
   });
 
-  return heatmap.phases.map((p) => (
-    <ImageOverlay
-      key={p.phase}
-      url={p.imageUrl}
-      bounds={bounds}
-      opacity={p.phase === phase ? 1 : 0}
-    />
-  ));
+  return (
+    <>
+      {heatmap.phases.map((p) => (
+        <ImageOverlay
+          key={p.phase}
+          url={p.imageUrl}
+          bounds={bounds}
+          opacity={p.phase === phase ? 1 : 0}
+        />
+      ))}
+      {hover && (
+        <div className="pointer-events-none absolute bottom-3 left-3 z-[1000] border border-border bg-panel/90 px-2 py-1 text-xs text-ink">
+          이 지점 {hover.percent}% · {hover.sampleCount}판
+        </div>
+      )}
+    </>
+  );
 }

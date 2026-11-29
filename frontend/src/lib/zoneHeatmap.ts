@@ -8,13 +8,15 @@ export const GRID_SIZE = 256;
 export const ZoneHeatmapFileSchema = z.object({
   mapSlug: z.string(),
   aggregatedAt: z.string(),
-  phases: z.array(
-    z.object({
-      phase: z.number().int(),
-      sampleCount: z.number().int(),
-      grid: z.string(),
-    }),
-  ),
+  phases: z
+    .array(
+      z.object({
+        phase: z.number().int(),
+        sampleCount: z.number().int(),
+        grid: z.string(),
+      }),
+    )
+    .min(1),
 });
 
 export interface LoadedPhase {
