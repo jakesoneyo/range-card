@@ -4,7 +4,6 @@ import { ConfigService } from '@nestjs/config';
 import { PrismaService } from '../prisma/prisma.service';
 import { PubgApiClient } from '../player-stats/pubg-api.client';
 import { PubgMatchSummary } from '../player-stats/pubg-api.types';
-import { PubgRateLimitedError } from '../player-stats/pubg-api.errors';
 import { mapWithConcurrency, sleep, withRetry } from './async-utils';
 import { extractPhaseCircles } from './extract-circles';
 import { MAP_SLUGS, MapSlug, toMapSlug } from './zone-map';
@@ -78,8 +77,13 @@ export class ZoneCollectorService {
           for (const id of ids)
             if (!shardById.has(id)) shardById.set(id, shard);
         } catch (err) {
-          if (!(err instanceof PubgRateLimitedError)) throw err;
-          this.logger.warn(`samples 레이트리밋 — ${shard} ${d}일 전 건너뜀`);
+          // 레이트리밋 포함 모든 실패는 해당 샤드·날짜만 건너뛴다(다음 실행에서 재조회됨)
+          const date = new Date(midnight - d * DAY_MS)
+            .toISOString()
+            .slice(0, 10);
+          this.logger.warn(
+            `samples 실패 — ${shard} ${date} 건너뜀: ${err instanceof Error ? err.message : String(err)}`,
+          );
         }
       }
     }

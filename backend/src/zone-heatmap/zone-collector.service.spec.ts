@@ -3,7 +3,10 @@
  * 샘플 날짜 계산, 레이트리밋 조합 스킵을 검증한다. 클라이언트·Prisma는 mock.
  */
 import { ZoneCollectorService } from './zone-collector.service';
-import { PubgRateLimitedError } from '../player-stats/pubg-api.errors';
+import {
+  PubgApiError,
+  PubgRateLimitedError,
+} from '../player-stats/pubg-api.errors';
 
 const NOW = new Date('2026-11-24T15:30:00Z');
 
@@ -137,5 +140,41 @@ describe('ZoneCollectorService', () => {
     const s = await service.collect({ days: 1, now: NOW });
     expect(client.getSampleMatchIds).toHaveBeenCalledTimes(2);
     expect(s.sampledIds).toBe(1);
+  });
+
+  it('samples가 일반 에러(PubgApiError·Error)여도 그 조합만 건너뛰고 계속한다', async () => {
+    const { service, client } = build();
+    client.getSampleMatchIds
+      .mockRejectedValueOnce(new PubgApiError('500'))
+      .mockRejectedValueOnce(new Error('network'))
+      .mockResolvedValue(['m1']);
+    client.getMatchSummary.mockResolvedValue(
+      meta('m1', 'competitive', 'Desert_Main'),
+    );
+    const s = await service.collect({ days: 2, now: NOW });
+    expect(client.getSampleMatchIds).toHaveBeenCalledTimes(4);
+    expect(s.sampledIds).toBe(1);
+  });
+
+  it('트랜잭션에 zoneMatch.create·zoneCircle.createMany 데이터를 전달한다', async () => {
+    const { service, client, prisma } = build();
+    client.getSampleMatchIds.mockImplementation((shard: string) =>
+      Promise.resolve(shard === 'kakao' ? ['m1'] : []),
+    );
+    client.getMatchSummary.mockResolvedValue(
+      meta('m1', 'competitive', 'Desert_Main'),
+    );
+    await service.collect({ days: 1, now: NOW });
+    expect(prisma.zoneMatch.create).toHaveBeenCalledWith({
+      data: {
+        matchId: 'm1',
+        shard: 'kakao',
+        mapSlug: 'miramar',
+        playedAt: new Date('2026-11-23T10:00:00Z'),
+      },
+    });
+    expect(prisma.zoneCircle.createMany).toHaveBeenCalledWith({
+      data: [{ matchId: 'm1', phase: 1, x: 100, y: 200, radius: 5000 }],
+    });
   });
 });
