@@ -26,3 +26,23 @@ export interface PubgPlayerStatsResult {
   seasonId: string;
   payload: PubgSeasonStatsResponse;
 }
+
+export interface PubgSamplesResponse {
+  data: { relationships: { matches: { data: { id: string }[] } } };
+}
+
+export interface PubgMatchResponse {
+  data: {
+    attributes: { matchType: string; mapName: string; createdAt: string };
+  };
+  included?: { type: string; attributes: { URL?: string } }[];
+}
+
+/** getMatchSummary() 결과 — 자기장 수집에 필요한 메타만 추린 형태. */
+export interface PubgMatchSummary {
+  matchId: string;
+  matchType: string;
+  mapName: string;
+  createdAt: Date;
+  telemetryUrl: string | null;
+}

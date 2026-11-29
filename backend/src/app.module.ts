@@ -8,6 +8,7 @@ import { AuthModule } from './auth/auth.module';
 import { MapsModule } from './maps/maps.module';
 import { SpawnPointsModule } from './spawn-points/spawn-points.module';
 import { PlayerStatsModule } from './player-stats/player-stats.module';
+import { ZoneHeatmapModule } from './zone-heatmap/zone-heatmap.module';
 
 @Module({
   imports: [
@@ -21,6 +22,7 @@ import { PlayerStatsModule } from './player-stats/player-stats.module';
     MapsModule,
     SpawnPointsModule,
     PlayerStatsModule,
+    ZoneHeatmapModule,
   ],
   providers: [{ provide: APP_GUARD, useClass: ThrottlerGuard }],
 })

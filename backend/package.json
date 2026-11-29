@@ -21,7 +21,8 @@
     "test:cov": "jest --coverage",
     "test:e2e": "jest --config ./test/jest-e2e.json",
     "seed:admin": "ts-node -r tsconfig-paths/register scripts/seed-admin.ts",
-    "seed:spawn-points": "ts-node -r tsconfig-paths/register scripts/seed-spawn-points.ts"
+    "seed:spawn-points": "ts-node -r tsconfig-paths/register scripts/seed-spawn-points.ts",
+    "zone:collect": "ts-node -r tsconfig-paths/register scripts/zone-collect.ts"
   },
   "dependencies": {
     "@nestjs/common": "^11.0.1",

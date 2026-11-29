@@ -6,5 +6,6 @@ import { PubgApiClient } from './pubg-api.client';
 @Module({
   controllers: [PlayerStatsController],
   providers: [PlayerStatsService, PubgApiClient],
+  exports: [PubgApiClient],
 })
 export class PlayerStatsModule {}

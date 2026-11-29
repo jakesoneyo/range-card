@@ -6,8 +6,11 @@ import {
   PubgRateLimitedError,
 } from './pubg-api.errors';
 import {
+  PubgMatchResponse,
+  PubgMatchSummary,
   PubgPlayerStatsResult,
   PubgPlayersResponse,
+  PubgSamplesResponse,
   PubgSeasonsResponse,
   PubgSeasonStatsResponse,
 } from './pubg-api.types';
@@ -38,6 +41,54 @@ export class PubgApiClient {
     const seasonId = await this.getCurrentSeasonId(shard);
     const payload = await this.getPlayerSeasonStats(shard, player.id, seasonId);
     return { playerId: player.id, playerName: player.name, seasonId, payload };
+  }
+
+  /**
+   * 샘플 매치 ID 목록. 공식 API에서 레이트리밋(분당 10회) 대상인 유일한 엔드포인트.
+   * @throws PubgRateLimitedError 429
+   */
+  async getSampleMatchIds(
+    shard: string,
+    createdAtStart: Date,
+  ): Promise<string[]> {
+    const res = await this.request<PubgSamplesResponse>(
+      `/shards/${shard}/samples?filter[createdAt-start]=${createdAtStart.toISOString()}`,
+    );
+    return res.data.relationships.matches.data.map((m) => m.id);
+  }
+
+  /**
+   * 매치 메타(유형·맵·시각·텔레메트리 URL). 레이트리밋 대상 아님.
+   * @throws PubgApiError 그 외 실패(404 포함 시 PubgPlayerNotFoundError)
+   */
+  async getMatchSummary(
+    shard: string,
+    matchId: string,
+  ): Promise<PubgMatchSummary> {
+    const res = await this.request<PubgMatchResponse>(
+      `/shards/${shard}/matches/${matchId}`,
+    );
+    const { matchType, mapName, createdAt } = res.data.attributes;
+    const asset = res.included?.find((i) => i.type === 'asset');
+    return {
+      matchId,
+      matchType,
+      mapName,
+      createdAt: new Date(createdAt),
+      telemetryUrl: asset?.attributes.URL ?? null,
+    };
+  }
+
+  /**
+   * 텔레메트리 이벤트 배열. CDN(공개 URL)이라 Authorization 헤더를 보내지 않는다.
+   * @throws PubgApiError HTTP 실패
+   */
+  async getTelemetry(url: string): Promise<unknown[]> {
+    const res = await fetch(url, { headers: { 'Accept-Encoding': 'gzip' } });
+    if (!res.ok) {
+      throw new PubgApiError(`텔레메트리 다운로드 실패: ${res.status}`);
+    }
+    return (await res.json()) as unknown[];
   }
 
   private async findPlayerByName(
