@@ -72,3 +72,36 @@ model PlayerStatsCache {
 
   @@unique([shard, playerName, seasonId])
 }
+
+// 자기장 히트맵 — 원본 원(ZoneCircle)이 진실의 원천, ZoneHeatmap은 재생성 가능한 파생 데이터
+model ZoneMatch {
+  matchId     String       @id // PUBG match id
+  shard       String // steam | kakao
+  mapSlug     String // erangel | miramar | rondo | taego
+  playedAt    DateTime
+  collectedAt DateTime     @default(now())
+  circles     ZoneCircle[]
+
+  @@index([mapSlug])
+}
+
+model ZoneCircle {
+  matchId String
+  match   ZoneMatch @relation(fields: [matchId], references: [matchId], onDelete: Cascade)
+  phase   Int // 1부터. 매치 내 서로 다른 흰 원이 나온 순서
+  x       Float // cm, 텔레메트리 원본값
+  y       Float
+  radius  Float
+
+  @@id([matchId, phase])
+}
+
+model ZoneHeatmap {
+  mapSlug      String
+  phase        Int
+  sampleCount  Int // 이 페이즈까지 진행된 판 수
+  grid         Bytes // 256×256 uint8(0~100%), zlib gzip 압축 상태로 저장
+  aggregatedAt DateTime
+
+  @@id([mapSlug, phase])
+}
