@@ -3,7 +3,7 @@
  * 앱 컨텍스트(DI)만 띄워 ZoneCollectorService.collect를 1회 실행하고 요약을 출력한다.
  */
 import { NestFactory } from '@nestjs/core';
-import { AppModule } from '../src/app.module';
+import { ZoneBatchModule } from '../src/zone-heatmap/zone-batch.module';
 import { ZoneCollectorService } from '../src/zone-heatmap/zone-collector.service';
 
 /** `--days=N` 또는 `--days N`. 미지정 시 3. 1~13 정수가 아니면 null. */
@@ -21,7 +21,7 @@ async function main() {
     console.error('사용법: npm run zone:collect -- --days=<1~13 정수>');
     process.exit(1);
   }
-  const app = await NestFactory.createApplicationContext(AppModule);
+  const app = await NestFactory.createApplicationContext(ZoneBatchModule);
   try {
     const s = await app.get(ZoneCollectorService).collect({ days });
     console.log(

@@ -4,7 +4,7 @@ import { ConfigService } from '@nestjs/config';
 import { PrismaService } from '../prisma/prisma.service';
 import { PubgApiClient } from '../player-stats/pubg-api.client';
 import { PubgMatchSummary } from '../player-stats/pubg-api.types';
-import { mapWithConcurrency, sleep, withRetry } from './async-utils';
+import { mapWithConcurrency, parseMs, sleep, withRetry } from './async-utils';
 import { extractPhaseCircles } from './extract-circles';
 import { MAP_SLUGS, MapSlug, toMapSlug } from './zone-map';
 
@@ -31,10 +31,14 @@ export class ZoneCollectorService {
     private readonly pubg: PubgApiClient,
     config: ConfigService,
   ) {
-    this.samplesIntervalMs = Number(
-      config.get('ZONE_SAMPLES_INTERVAL_MS') ?? 7000,
+    this.samplesIntervalMs = parseMs(
+      config.get<string | number>('ZONE_SAMPLES_INTERVAL_MS'),
+      7000,
     );
-    this.retryBaseMs = Number(config.get('ZONE_RETRY_BASE_MS') ?? 1000);
+    this.retryBaseMs = parseMs(
+      config.get<string | number>('ZONE_RETRY_BASE_MS'),
+      1000,
+    );
   }
 
   /**

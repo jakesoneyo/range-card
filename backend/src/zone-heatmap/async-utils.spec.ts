@@ -1,5 +1,5 @@
 /** mapWithConcurrency·withRetry 단위 테스트 — 동시성 상한과 재시도 횟수/마지막 에러 전파를 검증한다. */
-import { mapWithConcurrency, withRetry } from './async-utils';
+import { mapWithConcurrency, parseMs, withRetry } from './async-utils';
 
 describe('mapWithConcurrency', () => {
   it('동시 실행 수가 limit을 넘지 않고 모든 항목을 처리한다', async () => {
@@ -54,5 +54,17 @@ describe('withRetry', () => {
       .mockRejectedValueOnce(new Error('3'));
     await expect(withRetry(fn, 3, 0)).rejects.toThrow('3');
     expect(fn).toHaveBeenCalledTimes(3);
+  });
+});
+
+describe('parseMs', () => {
+  it('빈 문자열·비숫자·음수·미지정은 기본값, 유효 숫자(0 포함)는 그대로', () => {
+    expect(parseMs(undefined, 7000)).toBe(7000);
+    expect(parseMs('', 7000)).toBe(7000);
+    expect(parseMs('  ', 7000)).toBe(7000);
+    expect(parseMs('abc', 7000)).toBe(7000);
+    expect(parseMs('-5', 7000)).toBe(7000);
+    expect(parseMs('0', 7000)).toBe(0);
+    expect(parseMs('250', 7000)).toBe(250);
   });
 });

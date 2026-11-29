@@ -4,11 +4,11 @@
  */
 import { NestFactory } from '@nestjs/core';
 import { resolve } from 'path';
-import { AppModule } from '../src/app.module';
+import { ZoneBatchModule } from '../src/zone-heatmap/zone-batch.module';
 import { ZoneAggregatorService } from '../src/zone-heatmap/zone-aggregator.service';
 
 async function main() {
-  const app = await NestFactory.createApplicationContext(AppModule);
+  const app = await NestFactory.createApplicationContext(ZoneBatchModule);
   try {
     const aggregator = app.get(ZoneAggregatorService);
     const counts = await aggregator.aggregateAll();

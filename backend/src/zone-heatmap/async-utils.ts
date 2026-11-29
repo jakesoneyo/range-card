@@ -48,3 +48,15 @@ export async function withRetry<T>(
 
 export const sleep = (ms: number) =>
   new Promise<void>((resolve) => setTimeout(resolve, ms));
+
+/**
+ * 환경변수 ms 값 파싱. 빈 문자열·비숫자·음수는 기본값으로 대체한다
+ * (`Number("")`=0이 되어 간격 없이 호출 → 429 나는 것을 막기 위함). 명시적 "0"은 허용.
+ */
+export function parseMs(
+  raw: string | number | undefined,
+  fallback: number,
+): number {
+  const n = String(raw ?? '').trim() ? Number(raw) : NaN;
+  return Number.isFinite(n) && n >= 0 ? n : fallback;
+}
