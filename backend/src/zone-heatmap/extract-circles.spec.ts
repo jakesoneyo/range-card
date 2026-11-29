@@ -37,4 +37,33 @@ describe('extractPhaseCircles', () => {
       ]),
     ).toEqual([]);
   });
+
+  it('직전 원과만 비교하므로 A,B,A는 3개', () => {
+    expect(
+      extractPhaseCircles([
+        gs(100, 200, 5000),
+        gs(500, 500, 3000),
+        gs(100, 200, 5000),
+      ]),
+    ).toHaveLength(3);
+  });
+
+  it('반경이 같아도 위치만 바뀌면 새 원', () => {
+    expect(
+      extractPhaseCircles([gs(100, 200, 5000), gs(600, 200, 5000)]),
+    ).toHaveLength(2);
+  });
+
+  it('NaN·Infinity 반경이나 y 누락 이벤트는 무시', () => {
+    const noY = {
+      _T: 'LogGameStatePeriodic',
+      gameState: {
+        poisonGasWarningPosition: { x: 1, z: 0 },
+        poisonGasWarningRadius: 100,
+      },
+    };
+    expect(
+      extractPhaseCircles([gs(1, 1, NaN), gs(1, 1, Infinity), noY]),
+    ).toEqual([]);
+  });
 });
