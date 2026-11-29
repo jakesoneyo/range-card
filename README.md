@@ -70,13 +70,13 @@ DB가 없으면 임시 컨테이너로: `docker run -d -e POSTGRES_PASSWORD=post
 
 - Swagger: `http://localhost:3000/api/docs`
 - 백엔드: `npm test`(단위, mock only) · `npm run test:e2e`(Testcontainers, Docker 필요)
-- 프론트: `npm run test`(Vitest — `geo.ts`/`mortar.ts` 순수함수)
+- 프론트: `npm run test`(Vitest — `geo.ts`/`mortar.ts`/`zoneHeatmap.ts`/`mapUiStore` 순수 로직)
 - 히트맵 수동 실행(백엔드 `.env`에 `DATABASE_URL`·`PUBG_API_KEY` 필요): `npm run zone:collect -- --days=13`(첫 백필) → `npm run zone:aggregate`(`frontend/public/heatmaps/*.json` 생성)
 
 ## 데이터 출처와 한계
 
 - **맵 이미지**: `github.com/pubg/api-assets`(KRAFTON 공식, API 개발자용 리소스)의
-  고해상도(8192×8192, 지명 라벨 포함) 원본을 2048px WebP로 압축해 사용.
+  고해상도(8192×8192, 지명 라벨 포함) 원본을 5단 타일 피라미드(WebP, 줌별 네이티브 해상도)로 잘라 사용.
 - **좌표 데이터(고정 스폰/비밀의 방/지하벙커/차고집/글라이더/주유소)**: 공식 API가 이런 정적
   배치 정보를 제공하지 않아, 커뮤니티 자료(나무위키, BGMS 등)를 교차검증해 직접 큐레이션한
   것이다. **전수조사가 아니며 완전하지 않을 수 있고**, 게임 패치·맵 리메이크로 실제와 달라질

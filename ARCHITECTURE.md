@@ -91,17 +91,17 @@ localStorage). 유일한 인증 대상은 "좌표 데이터를 유지보수하�
 
 ## 5. 맵 이미지 출처
 
-`frontend/public/maps/<slug>.webp` (2048×2048)는 `github.com/pubg/api-assets`
+화면에 쓰는 이미지는 `github.com/pubg/api-assets`
 (KRAFTON 공식 GitHub, "Official Resources for PUBG API Developers")의
-`{맵}_Main_High_Res.png`(8192×8192 원본, 지명 라벨 포함 버전)를 `cwebp -q 85 -resize 2048 2048`로
-압축한 것이다. 같은 저장소에 라벨 없는 `_No_Text` 버전도 있으나, 지명이 있는 편이 실사용
+`{맵}_Main_High_Res.png`(8192×8192 원본, 지명 라벨 포함 버전)를 타일 피라미드
+(`frontend/public/maps/tiles/<slug>/{z}/{x}_{y}.webp`, 아래 참고)로 자른 것이다. 같은 저장소에 라벨 없는 `_No_Text` 버전도 있으나, 지명이 있는 편이 실사용
 가독성(어느 마을 근처인지 한눈에 파악)에 더 유리하다고 판단해 이쪽을 채택했다 — 부수적으로
 공식 지명과 큐레이션한 좌표 라벨을 육안 대조 검증하는 데도 도움이 됐다. 좌표 데이터는 이
 공식 이미지와 무관하게 별도로(커뮤니티 자료 교차검증) 큐레이션한다.
 
 지도 렌더링은 8192px 원본을 **5단 타일 피라미드**(512·1024·2048·4096·8192, 맵당 1,364장)로 잘라
-단일 `TileLayer`가 줌마다 네이티브 해상도 타일을 쓴다(기존 ImageOverlay+단일 레벨 구조의 줌
-깨짐 해소). 타일이 수천 장이라 Vercel 배포는 `--archive=tgz`를 쓴다.
+단일 `TileLayer`가 줌마다 네이티브 해상도 타일을 쓴다(2048px 단일 ImageOverlay 구조의 줌
+깨짐 해소 — 이제 단일 이미지는 화면에 쓰지 않는다). 타일이 수천 장이라 Vercel 배포는 `--archive=tgz`를 쓴다.
 
 ## 6. 자기장 히트맵 파이프라인
 
