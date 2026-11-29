@@ -33,9 +33,6 @@ jobs:
     defaults:
       run:
         working-directory: backend
-    env:
-      DATABASE_URL: ${{ secrets.DATABASE_URL }}
-      PUBG_API_KEY: ${{ secrets.PUBG_API_KEY }}
     steps:
       - uses: actions/checkout@v4
 
@@ -47,12 +44,17 @@ jobs:
 
       - run: npm ci
 
+      # 시크릿은 npm ci(의존성 설치 스크립트)에 노출되지 않도록 필요한 스텝에만 주입
       - run: npx prisma migrate deploy
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
 
       - name: 수집 (최근 N일 /samples → 경쟁전 자기장 원)
         # 입력값을 셸에 직접 보간하지 않고 env로 전달(스크립트 인젝션 방지). 범위 검증(1~13)은 스크립트가 수행.
         env:
           DAYS: ${{ inputs.days || 3 }}
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          PUBG_API_KEY: ${{ secrets.PUBG_API_KEY }}
         run: npm run zone:collect -- --days="$DAYS"
 
   aggregate:
@@ -64,8 +66,6 @@ jobs:
     defaults:
       run:
         working-directory: backend
-    env:
-      DATABASE_URL: ${{ secrets.DATABASE_URL }}
     steps:
       - uses: actions/checkout@v4
 
@@ -78,8 +78,12 @@ jobs:
       - run: npm ci
 
       - run: npx prisma migrate deploy
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
 
       - name: 집계 (누적 원 → 커버리지 그리드 → frontend/public/heatmaps/*.json)
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
         run: npm run zone:aggregate
 
       - name: 변경분 커밋·푸시
