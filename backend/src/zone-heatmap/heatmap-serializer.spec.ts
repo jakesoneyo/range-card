@@ -1,14 +1,13 @@
 import type { ZoneHeatmap } from '@prisma/client';
 import { serializeHeatmap } from './heatmap-serializer';
 
-const row = (phase: number, fill: number): ZoneHeatmap =>
-  ({
-    mapSlug: 'erangel',
-    phase,
-    sampleCount: 40 + phase,
-    grid: Buffer.alloc(4, fill),
-    aggregatedAt: new Date('2026-11-24T00:00:00.000Z'),
-  }) as ZoneHeatmap;
+const row = (phase: number, fill: number): ZoneHeatmap => ({
+  mapSlug: 'erangel',
+  phase,
+  sampleCount: 40 + phase,
+  grid: Buffer.alloc(4, fill),
+  aggregatedAt: new Date('2026-11-24T00:00:00.000Z'),
+});
 
 describe('serializeHeatmap', () => {
   it('phase 오름차순 + base64 grid', () => {

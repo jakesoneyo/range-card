@@ -12,4 +12,9 @@ describe('toMapSlug', () => {
     expect(toMapSlug('Savage_Main')).toBeNull();
     expect(toMapSlug('Range_Main')).toBeNull();
   });
+
+  it('프로토타입 키는 맵으로 오인하지 않고 null', () => {
+    expect(toMapSlug('constructor')).toBeNull();
+    expect(toMapSlug('toString')).toBeNull();
+  });
 });
