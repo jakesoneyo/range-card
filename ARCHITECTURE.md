@@ -99,6 +99,32 @@ localStorage). 유일한 인증 대상은 "좌표 데이터를 유지보수하�
 공식 지명과 큐레이션한 좌표 라벨을 육안 대조 검증하는 데도 도움이 됐다. 좌표 데이터는 이
 공식 이미지와 무관하게 별도로(커뮤니티 자료 교차검증) 큐레이션한다.
 
+지도 렌더링은 8192px 원본을 **5단 타일 피라미드**(512·1024·2048·4096·8192, 맵당 1,364장)로 잘라
+단일 `TileLayer`가 줌마다 네이티브 해상도 타일을 쓴다(기존 ImageOverlay+단일 레벨 구조의 줌
+깨짐 해소). 타일이 수천 장이라 Vercel 배포는 `--archive=tgz`를 쓴다.
+
+## 6. 자기장 히트맵 파이프라인
+
+백엔드가 라이브가 아니고(Render 무료 티어는 콜드스타트 30~50초) 데이터가 월 1회만 바뀌므로,
+집계 결과를 **정적 JSON으로 발행해 Vercel CDN에서 서빙**한다. 무거운 계산은 전부 사전에
+끝내서 페이즈 전환·맵 전환 시점엔 표시 전환만 한다(반응 속도 최우선).
+
+```mermaid
+graph LR
+  PUBG["api.pubg.com<br/>/samples + 텔레메트리"] -->|"매일 03:00 KST<br/>zone:collect (GH Actions)"| Neon[("Neon Postgres<br/>ZoneMatch · ZoneCircle")]
+  Neon -->|"매월 1일<br/>zone:aggregate"| JSON["frontend/public/heatmaps/*.json<br/>(256×256 grid, gzip+base64)"]
+  JSON -->|"봇 커밋 → 재배포"| CDN["Vercel CDN"]
+  CDN --> Browser["브라우저<br/>DecompressionStream 디코드"]
+  Browser --> Overlay["페이즈별 사전 렌더 오버레이<br/>(opacity 토글 + hover O(1) 조회)"]
+```
+
+- **수집**: 매일 최근 3일치 `/samples`를 훑어 신규 경쟁전 매치만 텔레메트리 다운로드 → 매치 1건 =
+  1 트랜잭션. 3일씩 겹쳐 훑어서 일시 실패 매치가 자동 재시도된다.
+- **집계**: 칸 중심이 N페이즈 원 안이면 +1, `round(count / sampleCount × 100)` = 커버리지 %.
+  `sampleCount < 30`인 페이즈는 제외. 맵 단위 트랜잭션으로 `ZoneHeatmap`을 통째로 교체.
+- **운영**: `zone-pipeline.yml`의 `concurrency`로 collect·aggregate가 겹치지 않으며, 월간
+  봇 커밋이 저장소 활동으로 잡혀 60일 무활동 스케줄 비활성화도 막는다.
+
 ## 알려진 한계
 
 - 좌표 데이터(`backend/data/*.spawn-points.json`)는 나무위키·커뮤니티 자료를 교차검증해
@@ -106,5 +132,7 @@ localStorage). 유일한 인증 대상은 "좌표 데이터를 유지보수하�
   추측으로 채우지 않고 비워뒀다(예: 론도의 고정 차량/비밀의 방/지하벙커, 미라마·태이고의
   지하벙커) — `LayerEmptyState`가 "아직 검증된 데이터 없음"으로 우아하게 처리한다.
 - 박격포 유효 사거리(121~700m)는 공식 확정 수치가 아니라 커뮤니티 추정치다.
+- 자기장 히트맵은 **누적 집계**라 패치로 룰이 바뀌면 옛 데이터가 섞인다(기간 창 필터는 필요해질 때 추가).
+  Vercel Hobby는 비상업 전용이라 광고(AdSense) 게재 시점엔 Pro 또는 Cloudflare Pages 이전이 필요하다.
 - 게임 패치·맵 리메이크로 좌표가 실제와 달라질 수 있다 — `SpawnPoint.isActive`/
   `lastVerifiedAt`이 이 드리프트에 대응하기 위한 필드다.

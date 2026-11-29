@@ -35,13 +35,14 @@ PUBG(배틀그라운드) **택티컬 맵 인텔 + 전적검색** 툴. "Range Car
 
 ## 핵심 기능
 
-| 기능                 | 설명                                                                           |
-| -------------------- | ------------------------------------------------------------------------------ |
-| 맵 인텔 오버레이     | 에란겔·미라마·론도·태이고 4개 맵, 레이어 7종 체크박스 토글                     |
-| 박격포 사거리 계산기 | 지도 두 지점 클릭 → 평면거리(m) → 유효사거리(121~700m) 판정, 순수함수로 검증됨 |
-| 전적검색             | 공식 PUBG API, 캐시(TTL 10분)+레이트리밋 방어로 10req/분 예산 보호             |
-| 로컬 즐겨찾기        | 로그인 없이 브라우저 localStorage에 닉네임 저장                                |
-| 관리자 좌표 CRUD     | JWT 인증, 지도 클릭으로 좌표 추가/수정 — 패치로 위치가 바뀌어도 대응 가능      |
+| 기능                 | 설명                                                                                                    |
+| -------------------- | ------------------------------------------------------------------------------------------------------- |
+| 맵 인텔 오버레이     | 에란겔·미라마·론도·태이고 4개 맵, 레이어 7종 체크박스 토글                                              |
+| 자기장 히트맵        | 경쟁전 N페이즈 흰 원 커버리지(%) 오버레이 — 매일 수집·월간 집계한 정적 JSON, 페이즈 전환은 opacity 토글 |
+| 박격포 사거리 계산기 | 지도 두 지점 클릭 → 평면거리(m) → 유효사거리(121~700m) 판정, 순수함수로 검증됨                          |
+| 전적검색             | 공식 PUBG API, 캐시(TTL 10분)+레이트리밋 방어로 10req/분 예산 보호                                      |
+| 로컬 즐겨찾기        | 로그인 없이 브라우저 localStorage에 닉네임 저장                                                         |
+| 관리자 좌표 CRUD     | JWT 인증, 지도 클릭으로 좌표 추가/수정 — 패치로 위치가 바뀌어도 대응 가능                               |
 
 ## 로컬 실행
 
@@ -70,6 +71,7 @@ DB가 없으면 임시 컨테이너로: `docker run -d -e POSTGRES_PASSWORD=post
 - Swagger: `http://localhost:3000/api/docs`
 - 백엔드: `npm test`(단위, mock only) · `npm run test:e2e`(Testcontainers, Docker 필요)
 - 프론트: `npm run test`(Vitest — `geo.ts`/`mortar.ts` 순수함수)
+- 히트맵 수동 실행(백엔드 `.env`에 `DATABASE_URL`·`PUBG_API_KEY` 필요): `npm run zone:collect -- --days=13`(첫 백필) → `npm run zone:aggregate`(`frontend/public/heatmaps/*.json` 생성)
 
 ## 데이터 출처와 한계
 
@@ -82,9 +84,14 @@ DB가 없으면 임시 컨테이너로: `docker run -d -e POSTGRES_PASSWORD=post
   픽셀 눈대중이 아니라 해당 사이트 Leaflet 마커의 실제 `{lat,lng}`를 스크립트로 직접 추출해
   게임 미터 좌표계(0~8000m)로 수학 변환한 값 — 상세는 `DATA-SOURCES.md` 참고.
 - **박격포 유효사거리(121~700m)**: 공식 확정 수치가 아닌 커뮤니티 추정치.
-- **전적 데이터**: 공식 `api.pubg.com`에서 직접 조회 — 이 부분만 실제 공식 API 연동이다.
+- **전적 데이터**: 공식 `api.pubg.com`에서 직접 조회 — 공식 API 연동은 전적검색과 아래 히트맵뿐이다.
+- **자기장 히트맵**: 공식 `/samples` + 매치 텔레메트리(`LogGameStatePeriodic`)에서 경쟁전 자기장 원을
+  직접 추출해 집계한다(GitHub Actions `zone-pipeline.yml`, 매일 수집·매월 1일 집계). **누적
+  집계라 패치로 자기장 설정이 바뀌면 옛 데이터가 섞이고**, API 보존 기간(약 14일) 때문에 매일
+  수집한다. 스팀·카카오 샤드만 대상이며 페이즈당 30판 미만은 노이즈로 제외한다.
+  개발 중 기능 설계는 [`docs/superpowers/specs/2026-11-24-zone-heatmap-design.md`](./docs/superpowers/specs/2026-11-24-zone-heatmap-design.md).
 
 ## 배포
 
-프론트: Vercel(예정). 백엔드: Docker 이미지 + 로컬/Render 검토 중. 라이브 링크는 배포
+프론트: Vercel(예정, Hobby는 비상업 전용이라 AdSense 게재 시 Pro 또는 Cloudflare Pages 이전 필요). 백엔드: Docker 이미지 + 로컬/Render 검토 중. 라이브 링크는 배포
 승인 후 추가.
