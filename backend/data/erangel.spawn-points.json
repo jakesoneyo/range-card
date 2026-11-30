@@ -9,73 +9,73 @@
   "spawnPoints": [
     {
       "type": "VEHICLE_FIXED",
-      "x": 455,
-      "y": 342,
+      "x": 444.0,
+      "y": 382.0,
       "label": "자르키 인근 고정 차량",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 753,
-      "y": 296,
+      "x": 735.0,
+      "y": 337.0,
       "label": "슈팅레인지 인근 고정 차량",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 1181,
-      "y": 204,
+      "x": 1153.0,
+      "y": 247.0,
       "label": "스탈베르 인근 고정 차량",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 1430,
-      "y": 68,
+      "x": 1396.0,
+      "y": 114.0,
       "label": "스탈베르 인근 고정 차량(2)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 282,
-      "y": 311,
+      "x": 275.0,
+      "y": 352.0,
       "label": "자르키 인근 고정 차량(2)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 436,
-      "y": 531,
+      "x": 426.0,
+      "y": 567.0,
       "label": "게오르고폴 인근 고정 차량",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 973,
-      "y": 286,
+      "x": 950.0,
+      "y": 327.0,
       "label": "세베르니 인근 고정 차량",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
@@ -89,23 +89,23 @@
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 1441,
-      "y": 330,
+      "x": 1407.0,
+      "y": 370.0,
       "label": "스탈베르 인근 고정 차량(3)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 1385,
-      "y": 567,
+      "x": 1353.0,
+      "y": 602.0,
       "label": "야스나야폴리아나 인근 고정 차량",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
@@ -119,533 +119,533 @@
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 913,
-      "y": 569,
+      "x": 892.0,
+      "y": 604.0,
       "label": "로조크 인근 고정 차량",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 664,
-      "y": 595,
+      "x": 648.0,
+      "y": 629.0,
       "label": "루인스 인근 고정 차량",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 812,
-      "y": 805,
+      "x": 793.0,
+      "y": 834.0,
       "label": "보트야드 인근 고정 차량",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 547,
-      "y": 956,
+      "x": 534.0,
+      "y": 982.0,
       "label": "가트카 인근 고정 차량",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 417,
-      "y": 828,
+      "x": 407.0,
+      "y": 857.0,
       "label": "병원 인근 고정 차량",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 254,
-      "y": 1110,
+      "x": 248.0,
+      "y": 1132.0,
       "label": "퀘리 인근 고정 차량",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 260,
-      "y": 1317,
+      "x": 254.0,
+      "y": 1334.0,
       "label": "퀘리 인근 고정 차량(2)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 382,
-      "y": 1505,
+      "x": 373.0,
+      "y": 1518.0,
       "label": "프리모르스크 인근 고정 차량",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 763,
-      "y": 1334,
+      "x": 745.0,
+      "y": 1351.0,
       "label": "페리피어 인근 고정 차량",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 963,
-      "y": 1479,
+      "x": 940.0,
+      "y": 1492.0,
       "label": "소스노브카군사기지 인근 고정 차량",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 449,
-      "y": 1127,
+      "x": 438.0,
+      "y": 1149.0,
       "label": "퀘리 인근 고정 차량(3)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 695,
-      "y": 1051,
+      "x": 679.0,
+      "y": 1074.0,
       "label": "포친키 인근 고정 차량",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 948,
-      "y": 1015,
+      "x": 926.0,
+      "y": 1039.0,
       "label": "포친키 인근 고정 차량(2)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 966,
-      "y": 723,
+      "x": 943.0,
+      "y": 754.0,
       "label": "로조크 인근 고정 차량(2)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 1046,
-      "y": 839,
+      "x": 1021.0,
+      "y": 867.0,
       "label": "스쿨 인근 고정 차량",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 1150,
-      "y": 751,
+      "x": 1123.0,
+      "y": 781.0,
       "label": "스쿨 인근 고정 차량(2)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 1339,
-      "y": 920,
+      "x": 1308.0,
+      "y": 946.0,
       "label": "쉘터 인근 고정 차량",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 1105,
-      "y": 1152,
+      "x": 1079.0,
+      "y": 1173.0,
       "label": "팜 인근 고정 차량",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 1325,
-      "y": 1129,
+      "x": 1294.0,
+      "y": 1151.0,
       "label": "팜 인근 고정 차량(2)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 1496,
-      "y": 1160,
+      "x": 1461.0,
+      "y": 1181.0,
       "label": "밀타 인근 고정 차량",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 1708,
-      "y": 402,
+      "x": 1668.0,
+      "y": 441.0,
       "label": "카메시키 인근 고정 차량(2)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 1552,
-      "y": 625,
+      "x": 1516.0,
+      "y": 658.0,
       "label": "맨션 인근 고정 차량",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 1762,
-      "y": 778,
+      "x": 1721.0,
+      "y": 808.0,
       "label": "리포브카 인근 고정 차량",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 1647,
-      "y": 1035,
+      "x": 1608.0,
+      "y": 1059.0,
       "label": "밀타파워 인근 고정 차량",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 1790,
-      "y": 1160,
+      "x": 1748.0,
+      "y": 1181.0,
       "label": "밀타파워 인근 고정 차량(2)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 1145,
-      "y": 1630,
+      "x": 1118.0,
+      "y": 1640.0,
       "label": "소스노브카군사기지 인근 고정 차량(2)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 1118,
-      "y": 1764,
+      "x": 1092.0,
+      "y": 1771.0,
       "label": "소스노브카군사기지 인근 고정 차량(3)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 1414,
-      "y": 1483,
+      "x": 1381.0,
+      "y": 1496.0,
       "label": "노보레프노예 인근 고정 차량",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 1546,
-      "y": 1546,
+      "x": 1510.0,
+      "y": 1558.0,
       "label": "노보레프노예 인근 고정 차량(2)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 363,
-      "y": 696,
+      "x": 354.5,
+      "y": 728.0,
       "label": "병원 인근 고정 차량(2)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "BOAT_FIXED",
-      "x": 1390,
-      "y": 45,
+      "x": 1357.5,
+      "y": 91.5,
       "label": "스탈베르 인근 고정 보트",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "BOAT_FIXED",
-      "x": 933,
-      "y": 225,
+      "x": 911.5,
+      "y": 267.5,
       "label": "세베르니 인근 고정 보트",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "BOAT_FIXED",
-      "x": 318,
-      "y": 241,
+      "x": 310.75,
+      "y": 283.25,
       "label": "자르키 인근 고정 보트",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "BOAT_FIXED",
-      "x": 1702,
-      "y": 351,
+      "x": 1662.5,
+      "y": 391.25,
       "label": "카메시키 인근 고정 보트",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "BOAT_FIXED",
-      "x": 420,
-      "y": 542,
+      "x": 409.75,
+      "y": 577.25,
       "label": "게오르고폴 인근 고정 보트",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "BOAT_FIXED",
-      "x": 1264,
-      "y": 542,
+      "x": 1234.75,
+      "y": 577.5,
       "label": "야스나야폴리아나 인근 고정 보트",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "BOAT_FIXED",
-      "x": 870,
-      "y": 732,
+      "x": 849.75,
+      "y": 762.75,
       "label": "보트야드 인근 고정 보트",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "BOAT_FIXED",
-      "x": 1846,
-      "y": 815,
+      "x": 1802.5,
+      "y": 843.75,
       "label": "리포브카 인근 고정 보트",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "BOAT_FIXED",
-      "x": 229,
-      "y": 887,
+      "x": 223.5,
+      "y": 914.0,
       "label": "병원 인근 고정 보트",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "BOAT_FIXED",
-      "x": 147,
-      "y": 1187,
+      "x": 143.5,
+      "y": 1207.0,
       "label": "퀘리 인근 고정 보트",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "BOAT_FIXED",
-      "x": 1843,
-      "y": 1183,
+      "x": 1800.25,
+      "y": 1203.75,
       "label": "밀타파워 인근 고정 보트",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "BOAT_FIXED",
-      "x": 1157,
-      "y": 1209,
+      "x": 1129.75,
+      "y": 1228.75,
       "label": "팜 인근 고정 보트",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "BOAT_FIXED",
-      "x": 1273,
-      "y": 1227,
+      "x": 1243.5,
+      "y": 1246.5,
       "label": "팜 인근 고정 보트(2)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "BOAT_FIXED",
-      "x": 1570,
-      "y": 1256,
+      "x": 1533.25,
+      "y": 1274.75,
       "label": "밀타 인근 고정 보트",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "BOAT_FIXED",
-      "x": 1459,
-      "y": 1250,
+      "x": 1424.75,
+      "y": 1268.75,
       "label": "밀타 인근 고정 보트(2)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "BOAT_FIXED",
-      "x": 1252,
-      "y": 1342,
+      "x": 1222.5,
+      "y": 1358.5,
       "label": "팜 인근 고정 보트(3)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "BOAT_FIXED",
-      "x": 987,
-      "y": 1371,
+      "x": 963.75,
+      "y": 1386.5,
       "label": "소스노브카군사기지 인근 고정 보트",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "BOAT_FIXED",
-      "x": 881,
-      "y": 1386,
+      "x": 860.0,
+      "y": 1402.0,
       "label": "페리피어 인근 고정 보트",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "BOAT_FIXED",
-      "x": 705,
-      "y": 1431,
+      "x": 688.0,
+      "y": 1445.5,
       "label": "페리피어 인근 고정 보트(2)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "BOAT_FIXED",
-      "x": 795,
-      "y": 1427,
+      "x": 776.75,
+      "y": 1441.75,
       "label": "페리피어 인근 고정 보트(3)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "BOAT_FIXED",
-      "x": 566,
-      "y": 1453,
+      "x": 552.5,
+      "y": 1466.75,
       "label": "페리피어 인근 고정 보트(4)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "BOAT_FIXED",
-      "x": 1587,
-      "y": 1461,
+      "x": 1549.5,
+      "y": 1474.75,
       "label": "노보레프노예 인근 고정 보트",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "BOAT_FIXED",
-      "x": 472,
-      "y": 1543,
+      "x": 460.5,
+      "y": 1554.75,
       "label": "프리모르스크 인근 고정 보트",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "GARAGE_HOUSE",
@@ -659,73 +659,73 @@
     },
     {
       "type": "GARAGE_HOUSE",
-      "x": 1342,
-      "y": 578,
+      "x": 1310.75,
+      "y": 612.25,
       "label": "야스나야폴리아나 인근 차고집",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "GARAGE_HOUSE",
-      "x": 588,
-      "y": 591,
+      "x": 573.75,
+      "y": 625.25,
       "label": "게오르고폴 인근 차고집",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "GARAGE_HOUSE",
-      "x": 1626,
-      "y": 653,
+      "x": 1587.5,
+      "y": 685.5,
       "label": "맨션 인근 차고집",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "GARAGE_HOUSE",
-      "x": 923,
-      "y": 704,
+      "x": 901.5,
+      "y": 735.5,
       "label": "로조크 인근 차고집",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "GARAGE_HOUSE",
-      "x": 1136,
-      "y": 720,
+      "x": 1109.75,
+      "y": 750.75,
       "label": "스쿨 인근 차고집",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "GARAGE_HOUSE",
-      "x": 1048,
-      "y": 728,
+      "x": 1023.25,
+      "y": 758.5,
       "label": "스쿨 인근 차고집(2)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "GARAGE_HOUSE",
-      "x": 1191,
-      "y": 763,
+      "x": 1162.75,
+      "y": 792.75,
       "label": "스쿨 인근 차고집(3)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "GARAGE_HOUSE",
@@ -739,63 +739,63 @@
     },
     {
       "type": "GARAGE_HOUSE",
-      "x": 432,
-      "y": 819,
+      "x": 422.25,
+      "y": 848.25,
       "label": "병원 인근 차고집",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "GARAGE_HOUSE",
-      "x": 910,
-      "y": 999,
+      "x": 888.5,
+      "y": 1023.5,
       "label": "포친키 인근 차고집",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "GARAGE_HOUSE",
-      "x": 1552,
-      "y": 1186,
+      "x": 1516.0,
+      "y": 1206.0,
       "label": "밀타 인근 차고집",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "GARAGE_HOUSE",
-      "x": 1478,
-      "y": 1481,
+      "x": 1443.75,
+      "y": 1494.0,
       "label": "노보레프노예 인근 차고집",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "GARAGE_HOUSE",
-      "x": 1541,
-      "y": 1508,
+      "x": 1505.0,
+      "y": 1520.25,
       "label": "노보레프노예 인근 차고집(2)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "GARAGE_HOUSE",
-      "x": 1554,
-      "y": 1532,
+      "x": 1517.75,
+      "y": 1543.75,
       "label": "노보레프노예 인근 차고집(3)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "GARAGE_HOUSE",
@@ -809,563 +809,563 @@
     },
     {
       "type": "GARAGE_HOUSE",
-      "x": 629,
-      "y": 667,
+      "x": 614.0,
+      "y": 699.75,
       "label": "루인스 인근 차고집",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "SECRET_ROOM",
-      "x": 354,
-      "y": 417,
+      "x": 346.0,
+      "y": 455.0,
       "label": "자르키 인근 비밀의 방",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "SECRET_ROOM",
-      "x": 667,
-      "y": 518,
+      "x": 651.0,
+      "y": 554.25,
       "label": "슈팅레인지 인근 비밀의 방",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "SECRET_ROOM",
-      "x": 1061,
-      "y": 457,
+      "x": 1035.75,
+      "y": 494.25,
       "label": "야스나야폴리아나 인근 비밀의 방",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "SECRET_ROOM",
-      "x": 1318,
-      "y": 122,
+      "x": 1287.0,
+      "y": 166.75,
       "label": "스탈베르 인근 비밀의 방",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "SECRET_ROOM",
-      "x": 1679,
-      "y": 484,
+      "x": 1639.25,
+      "y": 520.75,
       "label": "카메시키 인근 비밀의 방",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "SECRET_ROOM",
-      "x": 381,
-      "y": 861,
+      "x": 372.25,
+      "y": 888.75,
       "label": "병원 인근 비밀의 방",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "SECRET_ROOM",
-      "x": 774,
-      "y": 915,
+      "x": 756.25,
+      "y": 942.0,
       "label": "루인스 인근 비밀의 방",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "SECRET_ROOM",
-      "x": 1406,
-      "y": 831,
+      "x": 1372.75,
+      "y": 860.0,
       "label": "맨션 인근 비밀의 방",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "SECRET_ROOM",
-      "x": 1198,
-      "y": 1088,
+      "x": 1169.75,
+      "y": 1110.25,
       "label": "팜 인근 비밀의 방",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "SECRET_ROOM",
-      "x": 1737,
-      "y": 1210,
+      "x": 1696.75,
+      "y": 1229.5,
       "label": "밀타파워 인근 비밀의 방",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "SECRET_ROOM",
-      "x": 704,
-      "y": 1276,
+      "x": 687.5,
+      "y": 1294.0,
       "label": "페리피어 인근 비밀의 방",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "SECRET_ROOM",
-      "x": 325,
-      "y": 1373,
+      "x": 317.0,
+      "y": 1388.5,
       "label": "프리모르스크 인근 비밀의 방",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "SECRET_ROOM",
-      "x": 1132,
-      "y": 1473,
+      "x": 1105.25,
+      "y": 1486.25,
       "label": "소스노브카군사기지 인근 비밀의 방",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "SECRET_ROOM",
-      "x": 849,
-      "y": 1674,
+      "x": 829.25,
+      "y": 1683.25,
       "label": "소스노브카군사기지 인근 비밀의 방(2)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "SECRET_ROOM",
-      "x": 1459,
-      "y": 1681,
+      "x": 1425.0,
+      "y": 1689.5,
       "label": "노보레프노예 인근 비밀의 방",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.699Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "GLIDER",
-      "x": 1382.7,
-      "y": 79.1,
+      "x": 1350.25,
+      "y": 125.25,
       "label": "글라이더 스폰 1(북동쪽)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-16T20:25:47.883354Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "GLIDER",
-      "x": 1602.3,
-      "y": 87.6,
+      "x": 1564.75,
+      "y": 133.5,
       "label": "글라이더 스폰 2(북동쪽)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-16T20:25:47.883354Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "GLIDER",
-      "x": 1102.3,
-      "y": 240.4,
+      "x": 1076.5,
+      "y": 282.75,
       "label": "글라이더 스폰 3(북동쪽)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-16T20:25:47.883354Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "GLIDER",
-      "x": 875.3,
-      "y": 245.8,
+      "x": 854.75,
+      "y": 288.0,
       "label": "글라이더 스폰 4(북서쪽)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-16T20:25:47.883354Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "GLIDER",
-      "x": 733.2,
-      "y": 271.9,
+      "x": 716.0,
+      "y": 313.5,
       "label": "글라이더 스폰 5(북서쪽)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-16T20:25:47.883354Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "GLIDER",
-      "x": 1679.6,
-      "y": 304.4,
+      "x": 1640.25,
+      "y": 345.25,
       "label": "글라이더 스폰 6(북동쪽)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-16T20:25:47.883354Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "GLIDER",
-      "x": 614.1,
-      "y": 312.6,
+      "x": 599.75,
+      "y": 353.25,
       "label": "글라이더 스폰 7(북서쪽)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-16T20:25:47.883354Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "GLIDER",
-      "x": 426.0,
-      "y": 344.6,
+      "x": 416.0,
+      "y": 384.5,
       "label": "글라이더 스폰 8(북서쪽)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-16T20:25:47.883354Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "GLIDER",
-      "x": 227.6,
-      "y": 364.5,
+      "x": 222.25,
+      "y": 404.0,
       "label": "글라이더 스폰 9(북서쪽)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-16T20:25:47.883354Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "GLIDER",
-      "x": 894.5,
-      "y": 365.3,
+      "x": 873.5,
+      "y": 404.75,
       "label": "글라이더 스폰 10(북서쪽)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-16T20:25:47.883354Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "GLIDER",
-      "x": 1622.8,
-      "y": 391.4,
+      "x": 1584.75,
+      "y": 430.25,
       "label": "글라이더 스폰 11(북동쪽)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-16T20:25:47.883354Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "GLIDER",
-      "x": 1759.2,
-      "y": 434.7,
+      "x": 1718.0,
+      "y": 472.5,
       "label": "글라이더 스폰 12(북동쪽)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-16T20:25:47.883354Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "GLIDER",
-      "x": 433.4,
-      "y": 462.3,
+      "x": 423.25,
+      "y": 499.5,
       "label": "글라이더 스폰 13(북서쪽)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-16T20:25:47.883354Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "GLIDER",
-      "x": 1738.2,
-      "y": 531.2,
+      "x": 1697.5,
+      "y": 566.75,
       "label": "글라이더 스폰 14(북동쪽)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-16T20:25:47.883354Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "GLIDER",
-      "x": 840.7,
-      "y": 591.1,
+      "x": 821.0,
+      "y": 625.25,
       "label": "글라이더 스폰 15(북서쪽)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-16T20:25:47.883354Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "GLIDER",
-      "x": 1758.2,
-      "y": 665.1,
+      "x": 1717.0,
+      "y": 697.5,
       "label": "글라이더 스폰 16(북동쪽)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-16T20:25:47.883354Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "GLIDER",
-      "x": 691.2,
-      "y": 732.9,
+      "x": 675.0,
+      "y": 763.75,
       "label": "글라이더 스폰 17(북서쪽)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-16T20:25:47.883354Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "GLIDER",
-      "x": 271.4,
-      "y": 792.8,
+      "x": 265.0,
+      "y": 822.25,
       "label": "글라이더 스폰 18(북서쪽)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-16T20:25:47.883354Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "GLIDER",
-      "x": 401.4,
-      "y": 804.6,
+      "x": 392.0,
+      "y": 833.75,
       "label": "글라이더 스폰 19(북서쪽)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-16T20:25:47.883354Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "GLIDER",
-      "x": 270.8,
-      "y": 898.8,
+      "x": 264.5,
+      "y": 925.75,
       "label": "글라이더 스폰 20(북서쪽)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-16T20:25:47.883354Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "GLIDER",
-      "x": 1899.3,
-      "y": 990.7,
+      "x": 1854.75,
+      "y": 1015.5,
       "label": "글라이더 스폰 21(북동쪽)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-16T20:25:47.883354Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "GLIDER",
-      "x": 1737.0,
-      "y": 1010.2,
+      "x": 1696.25,
+      "y": 1034.5,
       "label": "글라이더 스폰 22(북동쪽)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-16T20:25:47.883354Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "GLIDER",
-      "x": 1927.9,
-      "y": 1126.1,
+      "x": 1882.75,
+      "y": 1147.75,
       "label": "글라이더 스폰 23(남동쪽)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-16T20:25:47.883354Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "GLIDER",
-      "x": 1780.5,
-      "y": 1167.1,
+      "x": 1738.75,
+      "y": 1187.75,
       "label": "글라이더 스폰 24(남동쪽)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-16T20:25:47.883354Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "GLIDER",
-      "x": 236.0,
-      "y": 1230.1,
+      "x": 230.5,
+      "y": 1249.25,
       "label": "글라이더 스폰 25(남서쪽)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-16T20:25:47.883354Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "GLIDER",
-      "x": 1734.7,
-      "y": 1234.9,
+      "x": 1694.0,
+      "y": 1254.0,
       "label": "글라이더 스폰 26(남동쪽)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-16T20:25:47.883354Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "GLIDER",
-      "x": 522.8,
-      "y": 1303.0,
+      "x": 510.5,
+      "y": 1320.5,
       "label": "글라이더 스폰 27(남서쪽)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-16T20:25:47.883354Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "GLIDER",
-      "x": 728.3,
-      "y": 1358.8,
+      "x": 711.25,
+      "y": 1375.0,
       "label": "글라이더 스폰 28(남서쪽)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-16T20:25:47.883354Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "GLIDER",
-      "x": 496.1,
-      "y": 1404.7,
+      "x": 484.5,
+      "y": 1419.75,
       "label": "글라이더 스폰 29(남서쪽)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-16T20:25:47.883354Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "GLIDER",
-      "x": 323.1,
-      "y": 1411.1,
+      "x": 315.5,
+      "y": 1426.0,
       "label": "글라이더 스폰 30(남서쪽)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-16T20:25:47.883354Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "GLIDER",
-      "x": 676.9,
-      "y": 1428.5,
+      "x": 661.0,
+      "y": 1443.0,
       "label": "글라이더 스폰 31(남서쪽)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-16T20:25:47.883354Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "GLIDER",
-      "x": 1456.4,
-      "y": 1529.3,
+      "x": 1422.25,
+      "y": 1541.5,
       "label": "글라이더 스폰 32(남동쪽)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-16T20:25:47.883354Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "GLIDER",
-      "x": 1402.1,
-      "y": 1557.2,
+      "x": 1369.25,
+      "y": 1568.75,
       "label": "글라이더 스폰 33(남동쪽)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-16T20:25:47.883354Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "GLIDER",
-      "x": 897.0,
-      "y": 1583.6,
+      "x": 876.0,
+      "y": 1594.5,
       "label": "글라이더 스폰 34(남서쪽)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-16T20:25:47.883354Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "GLIDER",
-      "x": 1073.7,
-      "y": 1638.4,
+      "x": 1048.5,
+      "y": 1648.0,
       "label": "글라이더 스폰 35(남동쪽)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-16T20:25:47.883354Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "GLIDER",
-      "x": 1259.0,
-      "y": 1638.4,
+      "x": 1229.5,
+      "y": 1648.0,
       "label": "글라이더 스폰 36(남동쪽)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-16T20:25:47.883354Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "GLIDER",
-      "x": 1345.3,
-      "y": 1670.4,
+      "x": 1313.75,
+      "y": 1679.25,
       "label": "글라이더 스폰 37(남동쪽)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-16T20:25:47.883354Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "GLIDER",
-      "x": 1043.7,
-      "y": 1683.7,
+      "x": 1019.5,
+      "y": 1689.5,
       "label": "글라이더 스폰 38(남동쪽)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-16T20:25:47.883354Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "GLIDER",
-      "x": 809.2,
-      "y": 1689.6,
+      "x": 790.25,
+      "y": 1698.0,
       "label": "글라이더 스폰 39(남서쪽)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-16T20:25:47.883354Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "GLIDER",
-      "x": 1051.6,
-      "y": 1748.5,
+      "x": 1027.0,
+      "y": 1755.5,
       "label": "글라이더 스폰 40(남동쪽)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/erangel",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-16T20:25:47.883354Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "GAS_STATION",
