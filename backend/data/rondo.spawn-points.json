@@ -9,23 +9,23 @@
   "spawnPoints": [
     {
       "type": "SECRET_ROOM",
-      "x": 323,
-      "y": 1609,
+      "x": 318.0,
+      "y": 1637.0,
       "label": "란포 인근 비밀의 방",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/rondo",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.746Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "SECRET_ROOM",
-      "x": 376,
-      "y": 1185,
+      "x": 364.25,
+      "y": 1206.0,
       "label": "펑툰 인근 비밀의 방",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/rondo",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.746Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "SECRET_ROOM",
@@ -109,43 +109,43 @@
     },
     {
       "type": "SECRET_ROOM",
-      "x": 1252,
-      "y": 383,
+      "x": 1266.0,
+      "y": 515.0,
       "label": "라이안 인근 비밀의 방(2)",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/rondo",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.746Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "SECRET_ROOM",
-      "x": 1819,
-      "y": 657,
+      "x": 1770.5,
+      "y": 691.5,
       "label": "로화싱 인근 비밀의 방",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/rondo",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.746Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "SECRET_ROOM",
-      "x": 1722,
-      "y": 1066,
+      "x": 1667.5,
+      "y": 1077.25,
       "label": "윤구 인근 비밀의 방",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/rondo",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.746Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "SECRET_ROOM",
-      "x": 1436,
-      "y": 1514,
+      "x": 1432.0,
+      "y": 1530.0,
       "label": "훙산 인근 비밀의 방",
       "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
       "sourceUrl": "https://bgms.kr/maps/rondo",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-13T19:31:47.746Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "SECRET_ROOM",
