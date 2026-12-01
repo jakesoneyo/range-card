@@ -399,483 +399,483 @@
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 798.4,
-      "y": 1632.3,
+      "x": 795.2,
+      "y": 1658.4,
       "label": "고정 차량(포니쿠페) 1(남서쪽)",
-      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음.",
+      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음. [2026-12-01 보정: 같은 출처 점 중 BGMS 마커와 대응되는 점들로 출처 전체의 좌표 오프셋을 피팅해 평행이동 보정]",
       "sourceUrl": "https://game.naver.com/lounge/Player_Unknowns_Battle_Grounds/board/detail/548850",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-17T12:01:43.504035Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 597.8,
-      "y": 576.1,
+      "x": 594.2,
+      "y": 600.5,
       "label": "고정 차량(포니쿠페) 2(북서쪽)",
-      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음.",
+      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음. [2026-12-01 보정: 같은 출처 점 중 BGMS 마커와 대응되는 점들로 출처 전체의 좌표 오프셋을 피팅해 평행이동 보정]",
       "sourceUrl": "https://game.naver.com/lounge/Player_Unknowns_Battle_Grounds/board/detail/548850",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-17T12:01:43.504035Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 1170.7,
-      "y": 889.0,
+      "x": 1168.3,
+      "y": 913.9,
       "label": "고정 차량(포니쿠페) 3(북동쪽)",
-      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음.",
+      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음. [2026-12-01 보정: 같은 출처 점 중 BGMS 마커와 대응되는 점들로 출처 전체의 좌표 오프셋을 피팅해 평행이동 보정]",
       "sourceUrl": "https://game.naver.com/lounge/Player_Unknowns_Battle_Grounds/board/detail/548850",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-17T12:01:43.504035Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 798.5,
-      "y": 929.9,
+      "x": 795.3,
+      "y": 954.9,
       "label": "고정 차량(포니쿠페) 4(북서쪽)",
-      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음.",
+      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음. [2026-12-01 보정: 같은 출처 점 중 BGMS 마커와 대응되는 점들로 출처 전체의 좌표 오프셋을 피팅해 평행이동 보정]",
       "sourceUrl": "https://game.naver.com/lounge/Player_Unknowns_Battle_Grounds/board/detail/548850",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-17T12:01:43.504035Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 1630.5,
-      "y": 1112.0,
+      "x": 1629.1,
+      "y": 1137.3,
       "label": "고정 차량(포니쿠페) 5(남동쪽)",
-      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음.",
+      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음. [2026-12-01 보정: 같은 출처 점 중 BGMS 마커와 대응되는 점들로 출처 전체의 좌표 오프셋을 피팅해 평행이동 보정]",
       "sourceUrl": "https://game.naver.com/lounge/Player_Unknowns_Battle_Grounds/board/detail/548850",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-17T12:01:43.504035Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 1006.1,
-      "y": 1701.6,
+      "x": 1003.4,
+      "y": 1727.8,
       "label": "고정 차량(포니쿠페) 6(남서쪽)",
-      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음.",
+      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음. [2026-12-01 보정: 같은 출처 점 중 BGMS 마커와 대응되는 점들로 출처 전체의 좌표 오프셋을 피팅해 평행이동 보정]",
       "sourceUrl": "https://game.naver.com/lounge/Player_Unknowns_Battle_Grounds/board/detail/548850",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-17T12:01:43.504035Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 667.9,
-      "y": 1049.6,
+      "x": 664.4,
+      "y": 1074.8,
       "label": "고정 차량(포니쿠페) 7(남서쪽)",
-      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음.",
+      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음. [2026-12-01 보정: 같은 출처 점 중 BGMS 마커와 대응되는 점들로 출처 전체의 좌표 오프셋을 피팅해 평행이동 보정]",
       "sourceUrl": "https://game.naver.com/lounge/Player_Unknowns_Battle_Grounds/board/detail/548850",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-17T12:01:43.504035Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 1173.7,
-      "y": 590.8,
+      "x": 1171.3,
+      "y": 615.3,
       "label": "고정 차량(포니쿠페) 8(북동쪽)",
-      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음.",
+      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음. [2026-12-01 보정: 같은 출처 점 중 BGMS 마커와 대응되는 점들로 출처 전체의 좌표 오프셋을 피팅해 평행이동 보정]",
       "sourceUrl": "https://game.naver.com/lounge/Player_Unknowns_Battle_Grounds/board/detail/548850",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-17T12:01:43.504035Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 1828.5,
-      "y": 769.0,
+      "x": 1827.5,
+      "y": 793.7,
       "label": "고정 차량(포니쿠페) 9(북동쪽)",
-      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음.",
+      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음. [2026-12-01 보정: 같은 출처 점 중 BGMS 마커와 대응되는 점들로 출처 전체의 좌표 오프셋을 피팅해 평행이동 보정]",
       "sourceUrl": "https://game.naver.com/lounge/Player_Unknowns_Battle_Grounds/board/detail/548850",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-17T12:01:43.504035Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 1306.1,
-      "y": 1300.1,
+      "x": 1304.0,
+      "y": 1325.7,
       "label": "고정 차량(포니쿠페) 10(남동쪽)",
-      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음.",
+      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음. [2026-12-01 보정: 같은 출처 점 중 BGMS 마커와 대응되는 점들로 출처 전체의 좌표 오프셋을 피팅해 평행이동 보정]",
       "sourceUrl": "https://game.naver.com/lounge/Player_Unknowns_Battle_Grounds/board/detail/548850",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-17T12:01:43.504035Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 1380.2,
-      "y": 1708.3,
+      "x": 1378.3,
+      "y": 1734.6,
       "label": "고정 차량(포니쿠페) 11(남동쪽)",
-      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음.",
+      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음. [2026-12-01 보정: 같은 출처 점 중 BGMS 마커와 대응되는 점들로 출처 전체의 좌표 오프셋을 피팅해 평행이동 보정]",
       "sourceUrl": "https://game.naver.com/lounge/Player_Unknowns_Battle_Grounds/board/detail/548850",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-17T12:01:43.504035Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 1300.3,
-      "y": 340.3,
+      "x": 1298.2,
+      "y": 364.4,
       "label": "고정 차량(포니쿠페) 12(북동쪽)",
-      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음.",
+      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음. [2026-12-01 보정: 같은 출처 점 중 BGMS 마커와 대응되는 점들로 출처 전체의 좌표 오프셋을 피팅해 평행이동 보정]",
       "sourceUrl": "https://game.naver.com/lounge/Player_Unknowns_Battle_Grounds/board/detail/548850",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-17T12:01:43.504035Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 1577.0,
-      "y": 352.0,
+      "x": 1575.5,
+      "y": 376.1,
       "label": "고정 차량(포니쿠페) 13(북동쪽)",
-      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음.",
+      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음. [2026-12-01 보정: 같은 출처 점 중 BGMS 마커와 대응되는 점들로 출처 전체의 좌표 오프셋을 피팅해 평행이동 보정]",
       "sourceUrl": "https://game.naver.com/lounge/Player_Unknowns_Battle_Grounds/board/detail/548850",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-17T12:01:43.504035Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 407.8,
-      "y": 376.5,
+      "x": 403.8,
+      "y": 400.6,
       "label": "고정 차량(포니쿠페) 14(북서쪽)",
-      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음.",
+      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음. [2026-12-01 보정: 같은 출처 점 중 BGMS 마커와 대응되는 점들로 출처 전체의 좌표 오프셋을 피팅해 평행이동 보정]",
       "sourceUrl": "https://game.naver.com/lounge/Player_Unknowns_Battle_Grounds/board/detail/548850",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-17T12:01:43.504035Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 1476.5,
-      "y": 1459.9,
+      "x": 1474.8,
+      "y": 1485.8,
       "label": "고정 차량(포니쿠페) 15(남동쪽)",
-      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음.",
+      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음. [2026-12-01 보정: 같은 출처 점 중 BGMS 마커와 대응되는 점들로 출처 전체의 좌표 오프셋을 피팅해 평행이동 보정]",
       "sourceUrl": "https://game.naver.com/lounge/Player_Unknowns_Battle_Grounds/board/detail/548850",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-17T12:01:43.504035Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 842.4,
-      "y": 1270.9,
+      "x": 839.3,
+      "y": 1296.5,
       "label": "고정 차량(포니쿠페) 16(남서쪽)",
-      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음.",
+      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음. [2026-12-01 보정: 같은 출처 점 중 BGMS 마커와 대응되는 점들로 출처 전체의 좌표 오프셋을 피팅해 평행이동 보정]",
       "sourceUrl": "https://game.naver.com/lounge/Player_Unknowns_Battle_Grounds/board/detail/548850",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-17T12:01:43.504035Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 873.6,
-      "y": 1226.9,
+      "x": 870.6,
+      "y": 1252.4,
       "label": "고정 차량(포니쿠페) 17(남서쪽)",
-      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음.",
+      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음. [2026-12-01 보정: 같은 출처 점 중 BGMS 마커와 대응되는 점들로 출처 전체의 좌표 오프셋을 피팅해 평행이동 보정]",
       "sourceUrl": "https://game.naver.com/lounge/Player_Unknowns_Battle_Grounds/board/detail/548850",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-17T12:01:43.504035Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 168.2,
-      "y": 1119.8,
+      "x": 163.7,
+      "y": 1145.1,
       "label": "고정 차량(포니쿠페) 18(남서쪽)",
-      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음.",
+      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음. [2026-12-01 보정: 같은 출처 점 중 BGMS 마커와 대응되는 점들로 출처 전체의 좌표 오프셋을 피팅해 평행이동 보정]",
       "sourceUrl": "https://game.naver.com/lounge/Player_Unknowns_Battle_Grounds/board/detail/548850",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-17T12:01:43.504035Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 458.5,
-      "y": 1449.1,
+      "x": 454.6,
+      "y": 1474.9,
       "label": "고정 차량(포니쿠페) 19(남서쪽)",
-      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음.",
+      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음. [2026-12-01 보정: 같은 출처 점 중 BGMS 마커와 대응되는 점들로 출처 전체의 좌표 오프셋을 피팅해 평행이동 보정]",
       "sourceUrl": "https://game.naver.com/lounge/Player_Unknowns_Battle_Grounds/board/detail/548850",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-17T12:01:43.504035Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 885.3,
-      "y": 696.1,
+      "x": 882.3,
+      "y": 720.7,
       "label": "고정 차량(포니쿠페) 20(북서쪽)",
-      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음.",
+      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음. [2026-12-01 보정: 같은 출처 점 중 BGMS 마커와 대응되는 점들로 출처 전체의 좌표 오프셋을 피팅해 평행이동 보정]",
       "sourceUrl": "https://game.naver.com/lounge/Player_Unknowns_Battle_Grounds/board/detail/548850",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-17T12:01:43.504035Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 1759.1,
-      "y": 391.0,
+      "x": 1758.0,
+      "y": 415.1,
       "label": "고정 차량(포니쿠페) 21(북동쪽)",
-      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음.",
+      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음. [2026-12-01 보정: 같은 출처 점 중 BGMS 마커와 대응되는 점들로 출처 전체의 좌표 오프셋을 피팅해 평행이동 보정]",
       "sourceUrl": "https://game.naver.com/lounge/Player_Unknowns_Battle_Grounds/board/detail/548850",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-17T12:01:43.504035Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 960.1,
-      "y": 216.7,
+      "x": 957.3,
+      "y": 240.6,
       "label": "고정 차량(포니쿠페) 22(북서쪽)",
-      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음.",
+      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음. [2026-12-01 보정: 같은 출처 점 중 BGMS 마커와 대응되는 점들로 출처 전체의 좌표 오프셋을 피팅해 평행이동 보정]",
       "sourceUrl": "https://game.naver.com/lounge/Player_Unknowns_Battle_Grounds/board/detail/548850",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-17T12:01:43.504035Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 645.7,
-      "y": 591.7,
+      "x": 642.2,
+      "y": 616.2,
       "label": "고정 차량(포니쿠페) 23(북서쪽)",
-      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음.",
+      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음. [2026-12-01 보정: 같은 출처 점 중 BGMS 마커와 대응되는 점들로 출처 전체의 좌표 오프셋을 피팅해 평행이동 보정]",
       "sourceUrl": "https://game.naver.com/lounge/Player_Unknowns_Battle_Grounds/board/detail/548850",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-17T12:01:43.504035Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 321.1,
-      "y": 605.3,
+      "x": 316.9,
+      "y": 629.8,
       "label": "고정 차량(포니쿠페) 24(북서쪽)",
-      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음.",
+      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음. [2026-12-01 보정: 같은 출처 점 중 BGMS 마커와 대응되는 점들로 출처 전체의 좌표 오프셋을 피팅해 평행이동 보정]",
       "sourceUrl": "https://game.naver.com/lounge/Player_Unknowns_Battle_Grounds/board/detail/548850",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-17T12:01:43.504035Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 1488.2,
-      "y": 1865.3,
+      "x": 1485.25,
+      "y": 1892.25,
       "label": "고정 차량(포터) 1(남동쪽)",
-      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음.",
-      "sourceUrl": "https://game.naver.com/lounge/Player_Unknowns_Battle_Grounds/board/detail/548850",
+      "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
+      "sourceUrl": "https://bgms.kr/maps/taego",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-17T12:01:43.504035Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 530.6,
-      "y": 1428.8,
+      "x": 527.0,
+      "y": 1454.75,
       "label": "고정 차량(포터) 2(남서쪽)",
-      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음.",
-      "sourceUrl": "https://game.naver.com/lounge/Player_Unknowns_Battle_Grounds/board/detail/548850",
+      "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
+      "sourceUrl": "https://bgms.kr/maps/taego",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-17T12:01:43.504035Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 605.5,
-      "y": 955.3,
+      "x": 600.75,
+      "y": 980.5,
       "label": "고정 차량(포터) 3(북서쪽)",
-      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음.",
-      "sourceUrl": "https://game.naver.com/lounge/Player_Unknowns_Battle_Grounds/board/detail/548850",
+      "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
+      "sourceUrl": "https://bgms.kr/maps/taego",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-17T12:01:43.504035Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 1485.5,
-      "y": 1378.9,
+      "x": 1483.75,
+      "y": 1404.25,
       "label": "고정 차량(포터) 4(남동쪽)",
-      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음.",
-      "sourceUrl": "https://game.naver.com/lounge/Player_Unknowns_Battle_Grounds/board/detail/548850",
+      "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
+      "sourceUrl": "https://bgms.kr/maps/taego",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-17T12:01:43.504035Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 1471.8,
-      "y": 633.8,
+      "x": 1471.0,
+      "y": 658.25,
       "label": "고정 차량(포터) 5(북동쪽)",
-      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음.",
-      "sourceUrl": "https://game.naver.com/lounge/Player_Unknowns_Battle_Grounds/board/detail/548850",
+      "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
+      "sourceUrl": "https://bgms.kr/maps/taego",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-17T12:01:43.504035Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 366.9,
-      "y": 1152.9,
+      "x": 363.5,
+      "y": 1178.25,
       "label": "고정 차량(포터) 6(남서쪽)",
-      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음.",
-      "sourceUrl": "https://game.naver.com/lounge/Player_Unknowns_Battle_Grounds/board/detail/548850",
+      "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
+      "sourceUrl": "https://bgms.kr/maps/taego",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-17T12:01:43.504035Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 1201.0,
-      "y": 1497.0,
+      "x": 1198.5,
+      "y": 1523.75,
       "label": "고정 차량(포터) 7(남동쪽)",
-      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음.",
-      "sourceUrl": "https://game.naver.com/lounge/Player_Unknowns_Battle_Grounds/board/detail/548850",
+      "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
+      "sourceUrl": "https://bgms.kr/maps/taego",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-17T12:01:43.504035Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 713.8,
-      "y": 496.2,
+      "x": 711.25,
+      "y": 519.0,
       "label": "고정 차량(포터) 8(북서쪽)",
-      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음.",
-      "sourceUrl": "https://game.naver.com/lounge/Player_Unknowns_Battle_Grounds/board/detail/548850",
+      "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
+      "sourceUrl": "https://bgms.kr/maps/taego",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-17T12:01:43.504035Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 1644.1,
-      "y": 456.4,
+      "x": 1640.75,
+      "y": 474.0,
       "label": "고정 차량(포터) 9(북동쪽)",
-      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음.",
-      "sourceUrl": "https://game.naver.com/lounge/Player_Unknowns_Battle_Grounds/board/detail/548850",
+      "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
+      "sourceUrl": "https://bgms.kr/maps/taego",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-17T12:01:43.504035Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 495.6,
-      "y": 737.8,
+      "x": 491.75,
+      "y": 760.75,
       "label": "고정 차량(포터) 10(북서쪽)",
-      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음.",
-      "sourceUrl": "https://game.naver.com/lounge/Player_Unknowns_Battle_Grounds/board/detail/548850",
+      "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
+      "sourceUrl": "https://bgms.kr/maps/taego",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-17T12:01:43.504035Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 1799.2,
-      "y": 835.3,
+      "x": 1800.25,
+      "y": 859.5,
       "label": "고정 차량(포터) 11(북동쪽)",
-      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음.",
-      "sourceUrl": "https://game.naver.com/lounge/Player_Unknowns_Battle_Grounds/board/detail/548850",
+      "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
+      "sourceUrl": "https://bgms.kr/maps/taego",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-17T12:01:43.504035Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 1081.0,
-      "y": 1632.3,
+      "x": 1076.75,
+      "y": 1656.75,
       "label": "고정 차량(포터) 12(남동쪽)",
-      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음.",
-      "sourceUrl": "https://game.naver.com/lounge/Player_Unknowns_Battle_Grounds/board/detail/548850",
+      "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
+      "sourceUrl": "https://bgms.kr/maps/taego",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-17T12:01:43.504035Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 699.0,
-      "y": 180.5,
+      "x": 696.0,
+      "y": 204.0,
       "label": "고정 차량(포터) 13(북서쪽)",
-      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음.",
-      "sourceUrl": "https://game.naver.com/lounge/Player_Unknowns_Battle_Grounds/board/detail/548850",
+      "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
+      "sourceUrl": "https://bgms.kr/maps/taego",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-17T12:01:43.504035Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 1814.8,
-      "y": 735.1,
+      "x": 1813.75,
+      "y": 761.5,
       "label": "고정 차량(포터) 14(북동쪽)",
-      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음.",
-      "sourceUrl": "https://game.naver.com/lounge/Player_Unknowns_Battle_Grounds/board/detail/548850",
+      "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
+      "sourceUrl": "https://bgms.kr/maps/taego",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-17T12:01:43.504035Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 801.5,
-      "y": 1682.9,
+      "x": 797.75,
+      "y": 1708.75,
       "label": "고정 차량(포터) 15(남서쪽)",
-      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음.",
-      "sourceUrl": "https://game.naver.com/lounge/Player_Unknowns_Battle_Grounds/board/detail/548850",
+      "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
+      "sourceUrl": "https://bgms.kr/maps/taego",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-17T12:01:43.504035Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 620.3,
-      "y": 1168.5,
+      "x": 618.25,
+      "y": 1200.0,
       "label": "고정 차량(포터) 16(남서쪽)",
-      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음.",
-      "sourceUrl": "https://game.naver.com/lounge/Player_Unknowns_Battle_Grounds/board/detail/548850",
+      "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
+      "sourceUrl": "https://bgms.kr/maps/taego",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-17T12:01:43.504035Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 1063.4,
-      "y": 1187.2,
+      "x": 1059.0,
+      "y": 1212.75,
       "label": "고정 차량(포터) 17(남동쪽)",
-      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음.",
-      "sourceUrl": "https://game.naver.com/lounge/Player_Unknowns_Battle_Grounds/board/detail/548850",
+      "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
+      "sourceUrl": "https://bgms.kr/maps/taego",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-17T12:01:43.504035Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 515.0,
-      "y": 1655.6,
+      "x": 512.5,
+      "y": 1681.5,
       "label": "고정 차량(포터) 18(남서쪽)",
-      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음.",
-      "sourceUrl": "https://game.naver.com/lounge/Player_Unknowns_Battle_Grounds/board/detail/548850",
+      "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
+      "sourceUrl": "https://bgms.kr/maps/taego",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-17T12:01:43.504035Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 1639.4,
-      "y": 1475.6,
+      "x": 1637.5,
+      "y": 1503.5,
       "label": "고정 차량(포터) 19(남동쪽)",
-      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음.",
-      "sourceUrl": "https://game.naver.com/lounge/Player_Unknowns_Battle_Grounds/board/detail/548850",
+      "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
+      "sourceUrl": "https://bgms.kr/maps/taego",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-17T12:01:43.504035Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 739.9,
-      "y": 1353.6,
+      "x": 735.25,
+      "y": 1377.75,
       "label": "고정 차량(포터) 20(남서쪽)",
-      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음.",
-      "sourceUrl": "https://game.naver.com/lounge/Player_Unknowns_Battle_Grounds/board/detail/548850",
+      "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
+      "sourceUrl": "https://bgms.kr/maps/taego",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-17T12:01:43.504035Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 1325.7,
-      "y": 957.2,
+      "x": 1323.5,
+      "y": 982.0,
       "label": "고정 차량(포터) 21(북동쪽)",
-      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음.",
-      "sourceUrl": "https://game.naver.com/lounge/Player_Unknowns_Battle_Grounds/board/detail/548850",
+      "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
+      "sourceUrl": "https://bgms.kr/maps/taego",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-17T12:01:43.504035Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 1109.4,
-      "y": 565.6,
+      "x": 1107.25,
+      "y": 591.75,
       "label": "고정 차량(포터) 22(북동쪽)",
-      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음.",
-      "sourceUrl": "https://game.naver.com/lounge/Player_Unknowns_Battle_Grounds/board/detail/548850",
+      "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
+      "sourceUrl": "https://bgms.kr/maps/taego",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-17T12:01:43.504035Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 1471.8,
-      "y": 1045.7,
+      "x": 1471.0,
+      "y": 1071.0,
       "label": "고정 차량(포터) 23(남동쪽)",
-      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음.",
-      "sourceUrl": "https://game.naver.com/lounge/Player_Unknowns_Battle_Grounds/board/detail/548850",
+      "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
+      "sourceUrl": "https://bgms.kr/maps/taego",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-17T12:01:43.504035Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "VEHICLE_FIXED",
-      "x": 382.5,
-      "y": 951.4,
+      "x": 379.5,
+      "y": 978.0,
       "label": "고정 차량(포터) 24(북서쪽)",
-      "description": "경쟁전(e스포츠) 룰셋 기준 고정 스폰 — 커뮤니티 공유 이미지(색상/아이콘 배지)에서 점 좌표를 픽셀 클러스터링으로 직접 추출해 변환(눈대중 아님). BGMS 인터랙티브 지도가 아닌 정적 이미지 출처라 스크립트 마커 추출 방식과는 다르지만 동일하게 좌표 사실만 옮겨 찍음.",
-      "sourceUrl": "https://game.naver.com/lounge/Player_Unknowns_Battle_Grounds/board/detail/548850",
+      "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음).",
+      "sourceUrl": "https://bgms.kr/maps/taego",
       "isActive": true,
-      "lastVerifiedAt": "2026-08-17T12:01:43.504035Z"
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "GAS_STATION",
@@ -1096,6 +1096,26 @@
       "sourceUrl": "https://pubgmaps.gg/map/taego",
       "isActive": true,
       "lastVerifiedAt": "2026-08-18T14:03:21.328310Z"
+    },
+    {
+      "type": "GLIDER",
+      "x": 1012.0,
+      "y": 610.0,
+      "label": "고정 글라이더 1(북서쪽)",
+      "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음). 고정 글라이더(매판 같은 자리 스폰).",
+      "sourceUrl": "https://bgms.kr/maps/taego",
+      "isActive": true,
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "type": "GLIDER",
+      "x": 915.0,
+      "y": 1555.0,
+      "label": "고정 글라이더 2(남서쪽)",
+      "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음). 고정 글라이더(매판 같은 자리 스폰).",
+      "sourceUrl": "https://bgms.kr/maps/taego",
+      "isActive": true,
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     }
   ]
 }

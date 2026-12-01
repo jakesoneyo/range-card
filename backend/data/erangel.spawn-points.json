@@ -1466,6 +1466,16 @@
       "sourceUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3602174806",
       "isActive": true,
       "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "type": "GLIDER",
+      "x": 1057.0,
+      "y": 556.0,
+      "label": "고정 글라이더 1(북동쪽)",
+      "description": "BGMS(bgms.kr) Leaflet 마커의 실제 좌표값을 스크립트로 직접 추출해 변환(픽셀 눈대중 아님, 이미지 자체는 저장/사용하지 않음). 고정 글라이더(매판 같은 자리 스폰).",
+      "sourceUrl": "https://bgms.kr/maps/erangel",
+      "isActive": true,
+      "lastVerifiedAt": "2026-12-01T00:00:00.000Z"
     }
   ]
 }
