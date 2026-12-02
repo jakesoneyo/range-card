@@ -6,6 +6,12 @@ import type { PlayerShard } from "../../lib/schemas";
 import { Panel } from "../ui/Panel";
 import { Badge } from "../ui/Badge";
 
+/** `division.bro.official.pc-2018-44` 같은 공식 시즌 ID에서 시즌 번호만 뽑는다. 형식이 다르면 원문 유지. */
+function seasonLabel(seasonId: string): string {
+  const number = /-(\d+)$/.exec(seasonId)?.[1];
+  return number ? `시즌 ${number}` : seasonId;
+}
+
 export function PlayerStatsCard({ stats }: { stats: PlayerStatsResponse }) {
   const favorite = {
     shard: stats.shard as PlayerShard,
@@ -15,13 +21,18 @@ export function PlayerStatsCard({ stats }: { stats: PlayerStatsResponse }) {
   const addFavorite = useFavoritesStore((state) => state.addFavorite);
   const removeFavorite = useFavoritesStore((state) => state.removeFavorite);
 
+  // 0판 모드(미플레이 TPP 등)는 숨기고 판수 많은 모드부터 보여준다.
+  const playedModes = stats.modes
+    .filter((mode) => mode.roundsPlayed > 0)
+    .sort((a, b) => b.roundsPlayed - a.roundsPlayed);
+
   return (
     <Panel className="p-5">
       <div className="flex items-start justify-between">
         <div>
           <h2 className="font-wordmark text-xl text-ink">{stats.playerName}</h2>
           <p className="text-xs text-sub">
-            {stats.shard.toUpperCase()} · 시즌 {stats.seasonId}
+            {stats.shard.toUpperCase()} · {seasonLabel(stats.seasonId)}
           </p>
         </div>
         <button
@@ -44,7 +55,7 @@ export function PlayerStatsCard({ stats }: { stats: PlayerStatsResponse }) {
       )}
 
       <div className="mt-4 space-y-3">
-        {stats.modes.map((mode) => {
+        {playedModes.map((mode) => {
           const winRate =
             mode.roundsPlayed > 0 ? (mode.wins / mode.roundsPlayed) * 100 : 0;
           const kd =
@@ -65,7 +76,7 @@ export function PlayerStatsCard({ stats }: { stats: PlayerStatsResponse }) {
             </div>
           );
         })}
-        {stats.modes.length === 0 && (
+        {playedModes.length === 0 && (
           <p className="text-sm text-sub">이번 시즌 플레이 기록이 없습니다.</p>
         )}
       </div>
