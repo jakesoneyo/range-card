@@ -4,7 +4,7 @@
  * zoomOffset=2라서 Leaflet 줌 -2..2가 타일 레벨 0..4에 1:1로 대응 — 줌마다 화면 해상도에 맞는
  * 레벨만 요청해 축소 시 요청 폭증과 업스케일 번짐이 없다. 줌 2(=8192px)가 원본 해상도라 maxZoom=2로 캡.
  */
-import { MapContainer, TileLayer, useMapEvent } from "react-leaflet";
+import { MapContainer, TileLayer, useMapEvent, ZoomControl } from "react-leaflet";
 import L, { CRS } from "leaflet";
 import { latLngToPixel, type PixelPoint } from "../../lib/geo";
 import type { MapEntity, SpawnPoint } from "../../lib/schemas";
@@ -61,7 +61,10 @@ export function MapCanvas({
         scrollWheelZoom
         className="h-full w-full bg-panel-2"
         attributionControl={false}
+        zoomControl={false}
       >
+        {/* 마커 팝업이 열릴 때 좌상단 기본 위치의 줌 버튼을 가리므로 우하단으로 옮긴다. */}
+        <ZoomControl position="bottomright" />
         <TileLayer
           url={`/maps/tiles/${map.slug}/{z}/{x}_{y}.webp`}
           tileSize={256}
