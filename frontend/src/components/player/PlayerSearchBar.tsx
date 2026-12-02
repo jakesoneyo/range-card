@@ -21,15 +21,20 @@ export function PlayerSearchBar({
 }) {
   const [shard, setShard] = useState<PlayerShard>(initialShard);
   const [name, setName] = useState(initialName);
+  const [showEmptyError, setShowEmptyError] = useState(false);
 
   function handleSubmit(event: FormEvent) {
     event.preventDefault();
-    if (!name.trim()) return;
+    if (!name.trim()) {
+      setShowEmptyError(true);
+      return;
+    }
+    setShowEmptyError(false);
     onSearch({ shard, name: name.trim() });
   }
 
   return (
-    <form onSubmit={handleSubmit} className="flex gap-2">
+    <form onSubmit={handleSubmit} className="flex flex-wrap gap-2">
       <select
         value={shard}
         onChange={(e) => setShard(e.target.value as PlayerShard)}
@@ -54,6 +59,11 @@ export function PlayerSearchBar({
         <Search size={15} />
         검색
       </button>
+      {showEmptyError && (
+        <p role="alert" className="w-full text-sm text-marker-secret">
+          닉네임을 입력해 주세요.
+        </p>
+      )}
     </form>
   );
 }
